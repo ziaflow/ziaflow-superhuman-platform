@@ -1,18 +1,19 @@
 ZiaFlow Superhuman Platform
 Standalone AI agent development, integration, and workflow engineering project
-Project status: Proposed — planning and repository review completed; implementation not started
+Project status: Local foundation prepared; read-only pilot not yet performed
 Document version: 1.0
 Date: November 17, 2026
-Proposed repository: ziaflow/ziaflow-superhuman-platform (private; not yet created)
+Working directory: C:\Users\jerem\ziaflow superhuman platform
+GitHub repository: https://github.com/ziaflow/ziaflow-superhuman-platform (GitHub authentication, repository access, and private visibility verified; branch protection and rulesets unverified)
 Development environment: Windows + VS Code + Codex
 Primary user-facing platform: Superhuman Go, Superhuman Docs, and Superhuman Mail
 Boundary: Completely independent of Hermes
 1. Executive summary
 ZiaFlow will build a standalone, code-first engineering platform for Superhuman Go agents and cross-system business workflows. The project combines VS Code, Codex, the Superhuman Packs SDK, MCP, APIs, GitHub, and the existing Superhuman ecosystem. It will standardize development, testing, documentation, deployment, and operation of AI-assisted business processes while reusing the Go agents and business applications already available.
 
-The long-term vision is an agent-assisted agency operating system supporting a complete client lifecycle: prospect discovery, lead qualification, proposal creation, approval, onboarding, project delivery, content production, monitoring, reporting, change requests, renewals, and sales growth. The first milestone is deliberately smaller: a verified standalone development environment, a documented inventory of existing Superhuman Go agents, and one safely tested read-only SDK-defined pilot agent.
+The long-term vision is an agent-assisted agency operating system supporting a complete client lifecycle: prospect discovery, lead qualification, proposal creation, approval, onboarding, project delivery, content production, monitoring, reporting, change requests, renewals, and sales growth. The first milestone is deliberately smaller: a verified standalone development environment, a documented inventory of existing Superhuman Go agents, and one safely tested read-only pilot reusing existing Docs and the Docs Readiness Check agent where live verification permits.
 
-Core decision: Create a new private GitHub repository, ziaflow-superhuman-platform. Do not reuse ziaflow-agents, connect to Hermes' runtime or configuration, or place this work in the production website repository.
+Core decision: Use the existing workspace and its configured GitHub repository, ziaflow/ziaflow-superhuman-platform; authentication, access, and private visibility were verified. Do not reuse ziaflow-agents, connect to Hermes' runtime or configuration, or place this work in the production website repository.
 What success looks like
 - An independent GitHub repository and reproducible VS Code environment.
 - A documented, tested method to build and install code-defined agents in Superhuman Go using the SDK where the installed version supports it.
@@ -35,7 +36,7 @@ The guiding principle is reuse before build; evidence before action; approval be
 3. Decisions made in this discussion
 Decision	Final position	Reason
 Standalone or shared with Hermes?	Standalone	Explicit requirement: no Hermes dependencies, shared profiles, memory, junctions, scheduler, or runtime configuration
-New or existing GitHub repository?	New private repository	Existing ziaflow-agents is Hermes-centric, and the production website repository has a different ownership and risk boundary
+New or existing GitHub repository?	Existing private ziaflow/ziaflow-superhuman-platform repository; access verified	Existing ziaflow-agents is Hermes-centric, and the production website repository has a different ownership and risk boundary
 Main development surface	VS Code + Codex	Actual local SDK/code/MCP configuration, reviewable changes, unit tests, CI, version history
 Human-facing workflow surface	Superhuman Go + Docs + Mail	Existing agents, contextual workflows, documentation, communication, and approvals
 Existing Builder agents	Retain and inventory first	Their configurations are not established as directly importable/editable from VS Code
@@ -66,7 +67,7 @@ ziaflow/sanity-copilot-eve-template	Private	Sanity workflow template with approv
 ziaflow/astro-wind-zf-test	Public	Existing Astro website, Sanity integration, tests, agent and MCP-related files	Remain separate; integrate through reviewed interfaces and PRs
 
 
-Repository conclusion: Although ziaflow-agents contains significant agent infrastructure, its documented identity and local paths are expressly Hermes-oriented. Reusing it would violate the standalone-project requirement. A new private repository is justified.
+Repository conclusion: Although ziaflow-agents contains significant agent infrastructure, its documented identity and local paths are expressly Hermes-oriented. Reusing it would violate the standalone-project requirement. The designated standalone repository provides the intended separation; branch protection and rulesets remain unverified.
 4.2 Existing Superhuman Go agents from the supplied discussion
 The prior agent catalog includes the following useful groups. Names and described capabilities were supplied in the conversation; individual prompts, live trigger settings, credentials, and actual tool permissions have not been audited.
 Group	Candidate agents	Proposed use
@@ -113,15 +114,15 @@ Tasks, project execution and milestones	ClickUp	Reviewable project events, assig
 Website editorial content and drafts	Sanity	Preview and publication through controlled CMS workflow
 Astro application source and deployment history	Website GitHub repo / Vercel	PR and build checks, not unmanaged writes
 Approved SOPs and operational knowledge	Superhuman Docs	Linked to agent specs in GitHub
-Agent code, tests, release configuration	New private GitHub repo	SDK build and CI
+Agent code, tests, release configuration	Designated GitHub repository	SDK build and CI
 Workflow event history and external IDs	Orchestrator/Supabase if adopted	Read-only dashboards and audit trails
 Client email conversations	Superhuman Mail / underlying mailbox	Extracted context with message references and approvals
 
 
 6. Independence requirements: Superhuman project vs Hermes
 This boundary is mandatory, not merely a naming convention.
-1. Use an independent working directory, e.g. C:\Users\jerem\Projects\ziaflow-superhuman-platform (confirm no path collision before creation).
-2. Use a new private Git repository with its own AGENTS.md, lockfile, CI, secrets, integration inventory, and releases.
+1. Use the existing independent working directory C:\Users\jerem\ziaflow superhuman platform.
+2. Use the designated private Git repository and maintain its own AGENTS.md, lockfile, CI, secrets, integration inventory, and releases.
 3. Do not use symlinks, NTFS junctions, submodules, copied runtime databases, shared profile directories, or scheduler configuration from Hermes.
 4. Do not source secrets or credentials from AppData\Local\hermes, .hermes, ziaflow-agents, or other Hermes storage.
 5. Do not configure Hermes as the orchestrator, fallback agent, deployment gateway, or a required tool.
@@ -140,7 +141,7 @@ gh --version
 codex --version
 codex mcp list
 code --list-extensions
-Inspect local Codex settings for deprecated or ignored keys, but do not change them as part of the discovery stage. Check whether the proposed destination folder exists. Confirm SDK-specific requirements against current official documentation.
+Inspect local Codex settings for deprecated or ignored keys, but do not change them as part of the discovery stage. Inspect the existing workspace, Git status, and configured remote before making changes. Confirm SDK-specific requirements against current official documentation.
 7.2 Required tools
 Tool	Purpose	Guidance
 VS Code Stable	Primary IDE	Create a dedicated ZiaFlow Superhuman profile
@@ -168,13 +169,11 @@ EditorConfig	EditorConfig.EditorConfig	Cross-editor conventions
 
 
 Add Astro, Tailwind, Playwright, Python, YAML, REST Client, Docker, and SQL extensions based on the specific pilot requirements—not by default.
-7.4 Example SDK pilot setup (approval required before execution)
+7.4 Optional future SDK setup (not needed for the first pilot; approval required before execution)
 Confirm installed SDK and current CLI guidance first; commands can change:
 # Proposed, not executed
-mkdir ziaflow-superhuman-platform
-cd ziaflow-superhuman-platform
-
-git init
+cd "C:\Users\jerem\ziaflow superhuman platform"
+# Existing Git repository: inspect status and remote before proceeding.
 npm init -y
 npm install --save @superhuman/plugins-sdk
 npm install --save-dev typescript @types/node
@@ -182,7 +181,7 @@ npx packs init --agent --name "ZiaFlow Agent Lab"
 code .
 Registration, upload, release, and agent installation involve service-side changes and should be performed only after local validation and separate approval. Never commit .env, generated credentials, authentication tokens, or private customer data.
 7.5 GitHub development workflow
-- main: protected, reviewed, stable; no direct production-impacting pushes.
+- main: keep reviewed and stable; branch protection and rulesets are unverified (inspection returned HTTP 403). No direct production-impacting pushes.
 - feature/*: scoped implementation work.
 - Pull request template: purpose, source evidence, affected apps, data permissions, test results, rollback steps.
 - CI: type check, lint, unit tests, secret scan; later integration/evaluation suites.
@@ -282,7 +281,7 @@ Agent acceptance criteria
 - Produces useful failures and stops on exhausted retries.
 - Links findings to source documents/records without exposing secrets.
 Initial pilot
-Create ZiaFlow Agent Lab, a read-only SDK-defined agent that can search approved Superhuman Docs, cite the relevant source, identify missing information, and provide review-ready recommendations. Confirm actual Go installation and execution behavior. No Mail sending, Close updates, Sanity publication, or website deployment.
+Use an approved synthetic Superhuman Doc and the existing Docs Readiness Check Go agent after verifying its live settings, permissions, and execution; otherwise use a documented manual handoff. Cite sources, identify missing information, and record a run ID, timestamps, status, and limitations. External writes, including drafts, require explicit authorization.
 11. Workflow 1 — Sales to onboarding (first business pilot)
 Goal: Turn a verified lead into a review-ready onboarding package without double entry, duplicate records, unauthorized communication, or invented buying intent.
 ```mermaid
@@ -343,7 +342,7 @@ This is a proposed shared identity model, not a plan to copy all customer data i
 14. Governance, privacy, safety and cost controls
 Permission tiers
 1. Read only: default for discovery, analytics, Docs research and audits.
-2. Draft/stage: prepare Docs, emails, content and proposed updates without external side effects.
+2. Draft/stage: prepare proposals locally or in conversation; creating or changing a draft in an external service is a write and requires explicit authorization.
 3. Approved write: perform one scoped and logged action after explicit authorization.
 4. Prohibited without separate policy: unsolicited sending, unreviewed publishing, financial changes, destructive SQL, force push, sensitive client data movement, bulk mutations.
 Runtime controls
@@ -362,14 +361,14 @@ The following phases are sequential gates, not committed delivery dates.
 Phase 0 — Read-only environment and access audit
 - [ ] Confirm installed VS Code, Node, npm, Git, GitHub CLI, Codex and available extensions.
 - [ ] Inspect active Codex MCP entries; identify duplicate or unrecognized configuration settings.
-- [ ] Confirm the proposed local workspace path is free and separate from Hermes.
-- [ ] Confirm ziaflow-superhuman-platform does not already exist under the desired owner.
+- [ ] Confirm the existing workspace is separate from Hermes; inspect its Git status and preserve existing work.
+- [x] Verify GitHub authentication, repository access, and private visibility.
 - [ ] Verify current official Superhuman SDK/CLI quickstart and supported agent methods.
 - [ ] Document credential ownership and approval requirements (never expose values).
 - [ ] Produce an environment-readiness report: verified / unverified / blocked.
 Exit criteria: All prerequisites and blockers documented; no system modified.
 Phase 1 — Private repository and reproducible IDE
-- [ ] Obtain approval, create new private ziaflow-superhuman-platform repository.
+- [x] Verify the existing repository and its private visibility; do not create or reinitialize it.
 - [ ] Initialize minimal TypeScript project with pinned SDK and lockfile.
 - [ ] Add README, project-specific AGENTS.md, architecture decision record and .gitignore.
 - [ ] Create dedicated VS Code profile and minimal recommended extensions.
@@ -383,13 +382,12 @@ Phase 2 — Superhuman connectivity and agent inventory
 - [ ] Record whether the SDK can manage, copy or migrate any existing Builder definitions; do not assume export functionality.
 - [ ] Define a standard versioned agent specification and evaluation format.
 Exit criteria: Verified connectivity and an actionable agent catalog; no agent deleted or changed.
-Phase 3 — Read-only Agent Lab proof of concept
-- [ ] Implement one minimal code-defined SDK agent in the new repo.
-- [ ] Test source retrieval, missing-data behavior, and unauthorized-action refusal.
-- [ ] Validate SDK build/install behavior with Go in a test configuration.
-- [ ] Add automated evaluation cases and record evidence.
-- [ ] Document release, uninstall/disable, rollback and operational limitations.
-Exit criteria: Independently reproducible, safely testable Go SDK agent with audit evidence.
+Phase 3 — Reuse-first read-only proof of concept
+- [ ] Select an approved synthetic Superhuman Doc and verify read-only access.
+- [ ] Verify the existing Docs Readiness Check Go agent’s live settings, permissions, and execution; otherwise use a documented manual handoff.
+- [ ] Test source retrieval, missing or conflicting data, repeated runs, and unauthorized-action refusal.
+- [ ] Record run ID, source references, timestamps, status, evidence, and limitations without an unauthorized external write.
+Exit criteria: A review-ready, evidence-backed result with no unapproved external action; use an SDK only if a verified need arises later.
 Phase 4 — Sales-to-onboarding pilot
 - [ ] Define source-of-truth records and normalized IDs for Mail, Close, Docs and ClickUp.
 - [ ] Add read-only access and verify deduplication/suppression queries.
@@ -425,9 +423,9 @@ These are not reasons to delay Phase 0; they are items Phase 0/2 must resolve:
 - Which existing Go agent responsibilities overlap based on actual instructions/tools, rather than similar names?
 - Which Windows VS Code/Codex settings still need cleanup from previously observed deprecated configurations?
 17. Immediate next action
-Run a read-only local environment audit in VS Code + Codex. After reviewing findings, approve creation of the new private repo and the minimal SDK pilot. Do not use ziaflow-agents as the parent, dependency, or source of environment configuration.
+Review and validate the local foundation, then seek approval for the reuse-first read-only pilot. Do not use ziaflow-agents as the parent, dependency, or source of environment configuration.
 Ready-to-paste Codex task
-Review my Windows VS Code and Codex environment for a new, standalone project named ziaflow-superhuman-platform. It must be completely independent of Hermes and ziaflow-agents. Inspect installed Node/npm/Git/GitHub CLI/Codex versions, VS Code extensions, existing Codex MCP entries, Superhuman SDK availability, and the proposed project path. Verify current official SDK and MCP commands. Check whether the target private repository name is already taken. Then produce a read-only readiness report, a minimal repository initialization plan, recommended extension list, credential and permission boundaries, and a first SDK Agent Lab test plan. Do not install, modify, clone over files, register credentials, create repositories, upload agents, send messages, or deploy anything. Separate verified findings, assumptions, blockers and proposed changes.
+Review my Windows VS Code and Codex environment for a new, standalone project named ziaflow-superhuman-platform. It must be completely independent of Hermes and ziaflow-agents. Inspect installed Node/npm/Git/GitHub CLI/Codex versions, VS Code extensions, existing Codex MCP entries, Superhuman SDK availability, and the existing workspace at C:\Users\jerem\ziaflow superhuman platform. Verify current official SDK and MCP commands. Verify access and private visibility for https://github.com/ziaflow/ziaflow-superhuman-platform and inspect the existing Git status and remote. Then produce a read-only readiness report, a minimal repository initialization plan, recommended extension list, credential and permission boundaries, and a first reuse-first read-only pilot test plan. Do not install, modify, clone over files, register credentials, create repositories, upload agents, send messages, or deploy anything. Separate verified findings, assumptions, blockers and proposed changes.
 
 18. Reference documentation and source provenance
 Official resources to revalidate during setup
