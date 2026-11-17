@@ -16,20 +16,20 @@ export function classify(request, context) {
   return { type, priority, missing };
 }
 
-export function createRun({ request, context, source }, id = crypto.randomUUID(), now = new Date()) {
+export function createRun({ request, context, source, docs }, id = crypto.randomUUID(), now = new Date()) {
   request = request.trim(); context = context.trim(); source = source.trim();
   if (!request) throw new Error('Enter a client request to continue.');
   const classification = classify(request, context);
   const firstSentence = request.split(/[.!?\n]/)[0].trim().slice(0, 90);
   return {
     id, timestamp: now.toISOString(), request, context,
-    source: source || 'Pasted request', classification, status: 'Pending review',
+    source: source || 'Pasted request', classification, status: 'Pending review', ...(docs ? { docs } : {}),
     proposal: {
       title: firstSentence || classification.type,
       description: request,
       owner: 'Unassigned — confirm owner',
       nextAction: 'Review the request, confirm scope and timing, then assign an owner.',
-      references: [source || 'Pasted request', ...(context ? ['Manually supplied project context'] : [])],
+      references: [source || 'Pasted request', ...(docs ? [`Superhuman Docs: ${docs.title} · ${docs.url} · Retrieved ${docs.retrievedAt}`] : context ? ['Manually supplied project context'] : [])],
     },
     reply: 'Hi,\n\nThanks for sending this over. We’ll review the details and follow up to confirm the scope and timing before moving forward.\n\nBest,\nThe ZiaFlow team',
   };

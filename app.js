@@ -4,6 +4,8 @@ const key = 'ziaflow-client-operations-v1';
 const $ = id => document.getElementById(id);
 let runs = [];
 let currentId = null;
+let docs = null;
+let retrieval = 0;
 try { const saved = JSON.parse(localStorage.getItem(key) || '[]'); if (Array.isArray(saved)) runs = saved; }
 catch { $('error').textContent = 'Saved history could not be read. New runs will not overwrite it until storage is available.'; }
 let storageAvailable = !$('error').textContent;
@@ -24,9 +26,9 @@ function history() {
 }
 function show(id) {
   const run = runs.find(item => item.id === id); if (!run) return;
-  $('context-source').value = 'manual'; contextMode();
+  retrieval++; docs = null; $('context-source').value = 'manual'; contextMode();
   currentId = id; $('empty').hidden = true; $('result').hidden = false;
-  $('request').value = run.request; $('context').value = run.context; $('source').value = run.source === 'Pasted request' ? '' : run.source;
+  $('request').value = run.request; if (!run.docs) $('context').value = run.context; $('source').value = run.source === 'Pasted request' ? '' : run.source;
   for (const [element, value] of Object.entries({ type: run.classification.type, priority: run.classification.priority, title: run.proposal.title, description: run.proposal.description, owner: run.proposal.owner, 'next-action': run.proposal.nextAction, references: run.proposal.references.join(' · '), reply: run.reply, 'run-id': run.id, timestamp: new Date(run.timestamp).toLocaleString(), 'evidence-source': run.source, 'evidence-status': run.status, 'decision-time': run.decisionTimestamp ? new Date(run.decisionTimestamp).toLocaleString() : 'Not yet decided', 'review-status': run.status })) $(element).textContent = value;
   $('missing').replaceChildren(...run.classification.missing.map(text => { const li = document.createElement('li'); li.textContent = text; return li; }));
   $('approve').disabled = $('reject').disabled = run.status !== 'Pending review';
@@ -34,9 +36,10 @@ function show(id) {
 }
 $('request-form').addEventListener('submit', event => {
   event.preventDefault();
-  if ($('context-source').value !== 'manual') { $('error').textContent = 'Select Manual to continue; Superhuman Docs retrieval is unavailable.'; return; }
+  if ($('context-source').value === 'docs' && !docs) { $('error').textContent = 'Superhuman Docs is unavailable. Select Manual to continue.'; return; }
   try {
-    const run = createRun({ request: $('request').value, context: $('context').value, source: $('source').value });
+    const activeDocs = $('context-source').value === 'docs' ? docs : null;
+    const run = createRun({ request: $('request').value, context: activeDocs ? activeDocs.content : $('context').value, source: $('source').value, docs: activeDocs ? { title: activeDocs.title, url: activeDocs.url, retrievedAt: activeDocs.retrievedAt } : null });
     runs.unshift(run); save(); show(run.id);
   } catch (error) { $('error').textContent = error.message; }
 });
@@ -48,7 +51,17 @@ function decide(status) {
 $('approve').addEventListener('click', () => decide('Approved locally'));
 $('reject').addEventListener('click', () => decide('Rejected locally'));
 function contextMode() { const manual = $('context-source').value === 'manual'; $('manual-context').hidden = !manual; $('docs-context').hidden = manual; if (storageAvailable) $('error').textContent = ''; }
-$('context-source').addEventListener('change', contextMode);
-$('sample').addEventListener('click', () => { $('context-source').value = 'manual'; contextMode(); $('request').value = 'Please update our website contact page with the new office hours by Friday.'; $('context').value = 'Synthetic project note: The contact page is managed by the web team. Confirm the new hours before making changes.'; $('source').value = 'Synthetic client email'; $('request').focus(); });
-$('new-run').addEventListener('click', () => { $('request-form').reset(); contextMode(); currentId = null; $('empty').hidden = false; $('result').hidden = true; $('review-status').textContent = 'Awaiting request'; history(); $('request').focus(); });
+async function loadDocs() {
+  const id = ++retrieval; docs = null; $('docs-details').hidden = true; $('docs-status').textContent = 'Connecting to Superhuman Docs…';
+  try {
+    const response = await fetch('/api/docs'); const data = await response.json();
+    if (!response.ok) throw new Error(data.error || 'Superhuman Docs retrieval failed.');
+    if (typeof data.title !== 'string' || typeof data.url !== 'string' || typeof data.retrievedAt !== 'string' || typeof data.content !== 'string') throw new Error('Superhuman Docs returned malformed data.');
+    if (id !== retrieval || $('context-source').value !== 'docs') return;
+    docs = data; $('docs-title').textContent = data.title; $('docs-url').textContent = data.url; $('docs-time').textContent = `Retrieved: ${data.retrievedAt}`; $('docs-content').textContent = data.content; $('docs-details').hidden = false; $('docs-status').textContent = 'Retrieved from Superhuman Docs.';
+  } catch (error) { if (id === retrieval) $('docs-status').textContent = error.message || 'Superhuman Docs retrieval failed.'; }
+}
+$('context-source').addEventListener('change', () => { contextMode(); if ($('context-source').value === 'docs') loadDocs(); else { retrieval++; docs = null; } });
+$('sample').addEventListener('click', () => { retrieval++; docs = null; $('context-source').value = 'manual'; contextMode(); $('request').value = 'Please update our website contact page with the new office hours by Friday.'; $('context').value = 'Synthetic project note: The contact page is managed by the web team. Confirm the new hours before making changes.'; $('source').value = 'Synthetic client email'; $('request').focus(); });
+$('new-run').addEventListener('click', () => { retrieval++; docs = null; $('request-form').reset(); contextMode(); currentId = null; $('empty').hidden = false; $('result').hidden = true; $('review-status').textContent = 'Awaiting request'; history(); $('request').focus(); });
 history();

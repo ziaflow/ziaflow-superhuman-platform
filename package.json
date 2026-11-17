@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "start": "node server.js",
-    "test": "node --test tests/workflow.test.js",
+    "test": "node --test tests/*.test.js",
     "test:e2e": "node tests/browser.e2e.cjs"
   },
   "engines": { "node": ">=20" }
