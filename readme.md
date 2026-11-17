@@ -12,6 +12,8 @@ npm start
 
 Open http://127.0.0.1:4173. Paste a request and optional context, or use the synthetic sample. Generate a proposal and review it; **Approve locally** and **Reject** only change this browser's state. They do not create tasks or send replies.
 
+The context selector includes a Superhuman Docs option, but live retrieval is unavailable: the application has no configured read-only Docs connection. Select Manual to continue. Pasted excerpts and source references are user-supplied, not live retrievals. No document metadata is presented as retrieved.
+
 History is stored in this browser's localStorage and persists across server and browser restarts for the same browser and origin, until browser data is cleared. It is not encrypted, shared, or backed up. Avoid real client or sensitive information on shared devices. Browser storage restrictions or clearing site data may prevent or erase persistence.
 
 Run `npm test` for deterministic workflow tests. The classifier uses simple keyword rules, not AI; priority and missing-information suggestions are heuristic and need human review. The suggested owner is intentionally unassigned. Source references are user-provided and are not independently verified.

@@ -8,6 +8,15 @@ const assert = require('node:assert/strict');
   try {
     const page = await browser.newPage({ viewport: { width: 1440, height: 900 } });
     await page.goto('http://127.0.0.1:4173');
+    await page.locator('#context').fill('Synthetic manually supplied context');
+    await page.locator('#context-source').selectOption('docs');
+    assert.match(await page.locator('#docs-context').textContent(), /unavailable/i);
+    await page.locator('#request').fill('Synthetic request');
+    await page.getByRole('button', { name: 'Generate proposal' }).click();
+    assert.match(await page.locator('#error').textContent(), /Select Manual/);
+    assert.equal(await page.locator('.history-item').count(), 0);
+    await page.locator('#context-source').selectOption('manual');
+    assert.equal(await page.locator('#context').inputValue(), 'Synthetic manually supplied context');
     await page.getByRole('button', { name: 'Use sample request' }).click();
     await page.getByRole('button', { name: 'Generate proposal' }).click();
     assert.equal(await page.locator('#type').textContent(), 'Website change');
