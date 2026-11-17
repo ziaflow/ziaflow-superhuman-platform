@@ -1,0 +1,12 @@
+{
+  "name": "ziaflow-client-operations",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test tests/workflow.test.js",
+    "test:e2e": "node tests/browser.e2e.cjs"
+  },
+  "engines": { "node": ">=20" }
+}

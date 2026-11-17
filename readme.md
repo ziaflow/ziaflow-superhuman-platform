@@ -1,9 +1,21 @@
-# ZiaFlow Superhuman Platform
+# ZiaFlow Client Operations
 
-Standalone development workspace for Superhuman Go agents and approved business-system integrations. The project uses Superhuman Docs for operational knowledge and keeps the website and Hermes projects separate.
+A local, deterministic client-request review MVP. It does not connect to Superhuman Docs, email, CRM, ClickUp, Linear, or any external service. No credentials are required.
 
-The local workspace is `C:\Users\jerem\ziaflow superhuman platform`; its configured Git remote is [ziaflow/ziaflow-superhuman-platform](https://github.com/ziaflow/ziaflow-superhuman-platform). GitHub authentication and private repository access have been verified; branch protection and rulesets remain unverified.
+## Start
 
-The [project plan](Docs/Ziaflow_Superhuman_Platform_Project_Plan.md) describes the proposed architecture, staged rollout, and read-only first pilot. The local foundation is prepared; the reuse-first read-only pilot has not yet run. No project SDK or application dependencies are configured yet.
+Requires Node.js 20 or later. From this directory run:
 
-Use VS Code and Codex for development. See [AGENTS.md](AGENTS.md) for project boundaries and review requirements. Do not put credentials or customer data in the repository.
+```sh
+npm start
+```
+
+Open http://127.0.0.1:4173. Paste a request and optional context, or use the synthetic sample. Generate a proposal and review it; **Approve locally** and **Reject** only change this browser's state. They do not create tasks or send replies.
+
+History is stored in this browser's localStorage and persists across server and browser restarts for the same browser and origin, until browser data is cleared. It is not encrypted, shared, or backed up. Avoid real client or sensitive information on shared devices. Browser storage restrictions or clearing site data may prevent or erase persistence.
+
+Run `npm test` for deterministic workflow tests. The classifier uses simple keyword rules, not AI; priority and missing-information suggestions are heuristic and need human review. The suggested owner is intentionally unassigned. Source references are user-provided and are not independently verified.
+
+The [project plan](Docs/Ziaflow_Superhuman_Platform_Project_Plan.md) describes the longer-term standalone architecture. Follow [AGENTS.md](AGENTS.md) for project boundaries and approval requirements.
+
+For the optional browser end-to-end test, start the app in another terminal and make `playwright-core` and a Chromium executable available. Then run `npm run test:e2e`. If they are not installed in this project, set `PLAYWRIGHT_CORE_PATH` to the existing package's absolute path and `CHROMIUM_PATH` to the browser executable; no application credentials are needed.
