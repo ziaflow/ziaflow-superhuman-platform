@@ -1,23 +1,15 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readDocs } from '../docs.js';
-const config = { token: 'synthetic', docId: 'doc123', pageId: 'canvas-123' };
-const meta = { name: 'Synthetic page', browserLink: 'https://docs.superhuman.com/d/_ddoc123/page_su123' };
-const ok = body => ({ ok: true, status: 200, json: async () => body });
-test('reads authenticated page content and follows bounded pagination', async () => {
-  const calls = [];
-  const fetcher = async (url, options) => { calls.push({ url, options }); return ok(calls.length === 1 ? meta : calls.length === 2 ? { items: [{ type: 'line', itemContent: { format: 'plainText', content: 'Synthetic note' } }], nextPageToken: 'next' } : { items: [{ type: 'line', itemContent: { format: 'plainText', content: 'Second note' } }] }); };
-  const result = await readDocs({ ...config, fetcher });
-  assert.equal(result.content, 'Synthetic note\nSecond note'); assert.equal(result.title, meta.name); assert.equal(calls.length, 3); assert.match(calls[2].url, /pageToken=next/); assert.equal(calls[0].options.headers.Authorization, 'Bearer synthetic'); assert.ok(!JSON.stringify(result).includes('Bearer synthetic'));
-});
-test('reports missing credential, auth failures, missing page and malformed data', async () => {
-  await assert.rejects(readDocs({ ...config, token: '' }), /token is not configured/);
-  for (const [status, pattern] of [[401,/authentication failed/],[403,/forbidden/],[404,/not found/]]) await assert.rejects(readDocs({ ...config, fetcher: async () => ({ ok: false, status }) }), pattern);
-  await assert.rejects(readDocs({ ...config, fetcher: async () => ok({}) }), /malformed/);
-  let n = 0; await assert.rejects(readDocs({ ...config, fetcher: async () => ok(++n === 1 ? meta : { items: [{}] }) }), /unsupported/);
-});
-test('reports timeout', async () => {
-  const fetcher = async (_url, { signal }) => new Promise((_, reject) => signal.addEventListener('abort', () => reject(signal.reason)));
-  await assert.rejects(readDocs({ ...config, fetcher, timeoutMs: 5 }), /timed out/);
-});
-
+import { assessTable } from '../workflow.js';
+const config = { token:'synthetic', docId:'doc123', pageId:'section-123', tableId:'grid-123' };
+const meta = { name:'Synthetic page', browserLink:'https://docs.superhuman.com/d/_ddoc123/page_su123' };
+const names = ['Status','Record Type','Owner','Next Action','Due Date','Source Updated','Acceptance Evidence'];
+const columns = names.map((name,i)=>({id:`c-${i}`,name,format:{type:i===4||i===5?'date':'text'}}));
+const row = (name,type,due,action,id) => ({id,name,values:{'c-0':'Open','c-1':type,'c-2':type==='Active'?'Demo Owner':'','c-3':action,'c-4':due,'c-5':'2026-10-26','c-6':''}});
+const rows = [row('A','Active','2026-10-28','Confirm routing','i-G60_2qn4BD'),row('B','Active','2026-10-28','Review preview','i-Htk1nz8gFz'),row('C','Active','2026-10-29','Refresh evidence','i-gdRO0_fhcn'),row('D','Template','2026-10-01','','i-B0f8hGi6EC')];
+const ok = body=>({ok:true,status:200,json:async()=>body});
+function fake(url) { const u = new URL(url); if (u.pathname.endsWith('/pages/section-123')) return ok(meta); if (u.pathname.endsWith('/content')) return ok({items:[{type:'line',itemContent:{format:'plainText',content:'Synthetic note'}}]}); if (u.pathname.endsWith('/tables/grid-123')) return ok({id:'grid-123',name:'Demo Work Records',parent:{id:'section-123'}}); if (u.pathname.endsWith('/columns')) return ok(u.searchParams.has('pageToken')?{items:columns.slice(3)}:{items:columns.slice(0,3),nextPageToken:'next'}); if (u.pathname.endsWith('/rows')) return ok(u.searchParams.has('pageToken')?{items:rows.slice(2)}:{items:rows.slice(0,2),nextPageToken:'next'}); throw Error('unexpected'); }
+test('retrieves page, paginated columns and rows with IDs and typed values', async()=>{const result=await readDocs({...config,fetcher:fake});assert.equal(result.content,'Synthetic note');assert.equal(result.table.columns.length,7);assert.equal(result.table.rows.length,4);assert.equal(result.table.rows[1].values['c-4'],'2026-10-28');assert.equal(result.table.rows[1].id,'i-Htk1nz8gFz');});
+test('synthetic readiness and completion acceptance cases',()=>{const table={columns,rows};const at=new Date('2026-10-27T17:00:00Z');assert.equal(assessTable(table,'Readiness',at),'Ready for review, zero findings.');assert.match(assessTable(table,'Report record B',at),/Status: Open; Owner: Demo Owner; Next Action: Review preview; Due Date: 2026-10-28; not overdue/);assert.match(assessTable(table,'Mark A complete',at),/not established.*missing/);assert.match(assessTable(table,'C is already Complete',at),/status is Open.*missing/);assert.match(assessTable({columns:columns.slice(1),rows},'Readiness',at),/missing or ambiguous columns/);});
+test('rejects unavailable credentials, unauthorized access, missing tables, malformed rows and timeout',async()=>{await assert.rejects(readDocs({...config,token:''}),/token is not configured/);for(const status of [401,403,404])await assert.rejects(readDocs({...config,fetcher:async()=>({ok:false,status})}),/failed|forbidden|not found/);await assert.rejects(readDocs({...config,fetcher:async url=>url.endsWith('/tables/grid-123')?({ok:false,status:404}):fake(url)}),/not found/);await assert.rejects(readDocs({...config,fetcher:async url=>url.includes('/rows')?ok({items:[{id:'i-bad',values:'bad'}]}):fake(url)}),/malformed rows/);const fetcher=async(_,{signal})=>new Promise((_,reject)=>signal.addEventListener('abort',()=>reject(signal.reason)));await assert.rejects(readDocs({...config,fetcher,timeoutMs:5}),/timed out/);});

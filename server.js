@@ -13,7 +13,7 @@ createServer(async (req, res) => {
     if (path === '/api/docs') {
       if (req.method !== 'GET' || req.headers.host !== `127.0.0.1:${port}` || (req.headers['sec-fetch-site'] && req.headers['sec-fetch-site'] !== 'same-origin')) { res.writeHead(403); res.end(); return; }
       try {
-        const data = await readDocs({ token: process.env.ZIAFLOW_DOCS_TOKEN, docId: process.env.ZIAFLOW_DOCS_DOCUMENT_ID, pageId: process.env.ZIAFLOW_DOCS_PAGE_ID });
+        const data = await readDocs({ token: process.env.ZIAFLOW_DOCS_TOKEN, docId: process.env.ZIAFLOW_DOCS_DOCUMENT_ID, pageId: process.env.ZIAFLOW_DOCS_PAGE_ID, tableId: process.env.ZIAFLOW_DOCS_TABLE_ID });
         res.writeHead(200, { 'Content-Type': 'application/json', 'Cache-Control': 'no-store' }); res.end(JSON.stringify(data));
       } catch (error) { res.writeHead(503, { 'Content-Type': 'application/json', 'Cache-Control': 'no-store' }); res.end(JSON.stringify({ error: error.message })); }
       return;
