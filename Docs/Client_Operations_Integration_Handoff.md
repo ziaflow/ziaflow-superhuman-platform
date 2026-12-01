@@ -45,3 +45,11 @@ The local pilot notes confirm the field names Owner, Next Action, and Due Date i
 4. Verify a new browser history entry does not contain retrieved page or table content. Inspect existing history only with appropriate privacy care; do not delete it. Run `npm test` and the existing browser end-to-end test as described in `readme.md`, and report mocked and live results separately.
 
 Do not push, merge, deploy, modify production systems, or add another MCP server. Preserve unrelated work and follow `AGENTS.md`.
+
+## SDK and connection review — November 18, 2026
+
+- Installed `@superhuman/plugins-sdk` 1.22.0 locally, pinned in `package.json` and `package-lock.json`. The SDK CLI reported 1.22.0 and all six existing unit tests passed. Installation used `--ignore-scripts`; the optional native execution environment was not verified. No agent was registered, uploaded, or installed.
+- Read-only Docs search and Mail account-list calls both failed during the shared `codex_apps` discovery handshake, before either service returned an account or permission result. This is not evidence of an account or permission failure. A `codex mcp list` attempt did not return, so standalone MCP configuration remains unverified.
+- The Docs desktop app displayed an existing ZiaFlow document and its content. The Mail desktop app displayed three account entries and an open mailbox view. These observations do not prove Codex MCP authentication, live data freshness, or effective permissions.
+- Docs and Mail tools and bundled Mail skills are exposed in this session, but their live connections remain unverified. Avoid adding duplicate MCPs or skills until the shared startup failure is investigated and the existing connections are tested.
+- Next: restore the connected-app startup path, then repeat one read-only Docs search and Mail account-list call. Separately test the existing project-scoped Docs REST adapter using the synthetic fixture and the steps above. Keep credentials private and obtain explicit authorization for external writes.

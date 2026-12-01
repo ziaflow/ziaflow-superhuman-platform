@@ -1,0 +1,257 @@
+# Superhuman Docs read-only scan checkpoint
+
+November 26, 2026. This is a partial scan; the baseline contains 829 page entries. Page-body calls return at most 100 blocks per request. This checkpoint contains metadata only, not copied body text or row values.
+
+Page bodies: 154 read at least once; 3 indicate further block pagination is needed. 3 initial page calls failed or timed out.
+Table rows: 39 tables had an initial check, and the one paginated table returned 1339 additional rows. Newly discovered tables beyond those 39 have not yet been checked.
+Schema mapping: schema_explain returned tool not found on retry. No external writes were made.
+
+## Page reads
+
+- whG81t4a6P / pages/section-TDolsGfg9q: Sales and communications
+- whG81t4a6P / pages/section-8bEiEa5WWf: Knowledge and operating rules
+- f-ORCORKP9 / pages/section-gT0EF7ih_z: Overview & Analytics Hub
+- f-ORCORKP9 / pages/section-v0yMBnxb5x: AddRow()
+- 7Yff0Q1Ld2 / pages/section-arO7eQGBfS: 01 — Start Here & Agent Control Center
+- 7Yff0Q1Ld2 / pages/section--HX0Z0v4-g: November 4 — Website, Agents, Content and Connection Status
+- xW24tgCZSn / pages/section-BNoLAj2giw: Linear Task Register
+- whG81t4a6P / pages/section-5PXiQbYhag: Home
+- whG81t4a6P / pages/section-GJFMFRcVip: Website and metrics
+- whG81t4a6P / pages/section-3BJoZWsBfG: Projects and tasks
+- VDfI1CLVzW / pages/section-4gumhKpfrc: Article Summaries and Review
+- f-ORCORKP9 / pages/section-mGIrpxOD4A: Google Search Console Data
+- f-ORCORKP9 / pages/section-t531yWHGwD: Building Block Definitions
+- f-ORCORKP9 / pages/section-WVWOBj6G5b: Sheets
+- f-ORCORKP9 / pages/section-NiypMNj9w9: GetSheetValues()
+- f-ORCORKP9 / pages/section-Rhk3iZ4tii: UpdateRow()
+- f-ORCORKP9 / pages/section-VD8f1bln7b: Getting Started & Examples
+- f-ORCORKP9 / pages/section-mM6PujVs55: Installing and syncing
+- f-ORCORKP9 / pages/section-_cGmQ0d0J2: Manage your sync
+- f-ORCORKP9 / pages/section-opBCJpG6wF: Adding New Rows
+- f-ORCORKP9 / pages/section-YIAcpbgP7z: Updating Rows
+- f-ORCORKP9 / pages/section-4cxNEmbP63: Clarity Dashboard
+- f-ORCORKP9 / pages/section-q26o_21yXC: ZiaFlow SEO - Sheet7
+- f-ORCORKP9 / pages/section-GZRF_Ei-ef: Search Performance Overview
+- f-ORCORKP9 / pages/section-Gkvl5dZ7Ux: SEO Service Page Drafts — November 2026
+- 7Yff0Q1Ld2 / pages/section-6zzv3nF2LY: 03 — Content Inventory
+- 7Yff0Q1Ld2 / pages/section-LMvoSX1l_4: Blog Planning & Editorial Staging — November 5, 2026
+- 7Yff0Q1Ld2 / pages/section-_UACIarSTo: 07 — Publishing Workflow
+- 7Yff0Q1Ld2 / pages/section-bAGN9rl5vE: 04 — Brand & Messaging Guidelines
+- 7Yff0Q1Ld2 / pages/section-s3OUniJnMt: 05 — SEO & KPI Reference
+- 7Yff0Q1Ld2 / pages/section-4WPFgIhT82: 06 — Review & Approval Queue
+- 7Yff0Q1Ld2 / pages/section-0ghsW5NOEC: Draft — ZiaFlow Website Build Overview: Tools, Platforms, Work & Audits
+- 7Yff0Q1Ld2 / pages/section-IhN9mv4sca: Draft — ZiaFlow Client-Facing Overview & FAQs
+- 7Yff0Q1Ld2 / pages/section-SJtk9_4FGv: 02 — File Library
+- 7Yff0Q1Ld2 / pages/section-czcnLOe9op: 08 — Website Improvement Backlog
+- 7Yff0Q1Ld2 / pages/section-ZN6Sp0c_oP: Company Info
+- 7Yff0Q1Ld2 / pages/section-hLX6IxguDI: Bing AI Performance — Reviewed Opportunity Matrix
+- 7Yff0Q1Ld2 / pages/section-qOlcY-lW8e: Sanity Blog Archive — November 5, 2026
+- 7Yff0Q1Ld2 / pages/section-XZv_BSrzY_: Microsoft Clarity: What It Is and Why It Matters for SEO, UX, and UI
+- 7Yff0Q1Ld2 / pages/section-gkUXmM1smO: Google Local Service Ads for Electricians: The Phoenix Blueprint for Verified Leads
+- 7Yff0Q1Ld2 / pages/section-0Ab3-3T9B3: AI Website Assistants: How to Evaluate Context, Usability, and Lead Quality
+- 7Yff0Q1Ld2 / pages/section-m7xvOPGiUt: Microsoft Ads in 2026: The Complete Guide to Advertising Beyond Google
+- 7Yff0Q1Ld2 / pages/section-8jLAo3vRDB: Arizona Service-Area Pages: What to Verify Before Adding ZIP-Code Pages
+- 7Yff0Q1Ld2 / pages/section-mvyi1V91Ml: Custom Web Applications for Arizona SMBs: When AI Features Make Sense
+- 7Yff0Q1Ld2 / pages/section-CXW0zkLHMF: Phoenix Conversion Rate Optimization: Finding and Fixing Website Conversion Friction
+- 7Yff0Q1Ld2 / pages/section-OX65-GgxL9: Google Search, Microsoft Ads, or LinkedIn: A Channel-Fit Checklist for Arizona Businesses
+- 7Yff0Q1Ld2 / pages/section-RyZb-GmGIS: Intelligent Website Assistants: How AI Decreases Bounce Rate & Retains Context
+- 7Yff0Q1Ld2 / pages/section-7HojKAaAAX: Marketing Automation for Phoenix SMBs: Connecting Leads, CRM, and Client Intake
+- 7Yff0Q1Ld2 / pages/section-unrTwoPXWA: Phoenix AI Web Engineering: Building Custom High-Performance Web Apps for Arizona SMBs
+- 7Yff0Q1Ld2 / pages/section-pILBHY7q8M: A Contact Page Visit Is Not a Lead: A Website Tracking Checklist
+- 7Yff0Q1Ld2 / pages/section-mbbfGeKoKR: Superhuman Go Review: How AI Agents and Connectors Could Change the Way We Work (more blocks)
+- 7Yff0Q1Ld2 / pages/section-uadErRf-RF: Microsoft Advertising for B2B Businesses: A Practical Evaluation Framework
+- 7Yff0Q1Ld2 / pages/section-zogx6knIUW: Phoenix Conversion Rate Optimization: How Valley Service Businesses Double Inbound Leads
+- dKELOJCSiL / pages/section-jNcip7U-M-: Page Summaries
+- 6oOD9I9yvu / pages/section-sTcJdtWzMC: Start Here — Reuse Register & Change Log
+- 6oOD9I9yvu / pages/section-20F_3hyyjp: Existing Assets & Implementation Status — GitHub Audit (Reported)
+- 6oOD9I9yvu / pages/section-H2gm5dhFKi: Superhuman Go — Agents and Connectors
+- 6oOD9I9yvu / pages/section-ul6V6jUuDX: SEO & Website Agent Workflow — Reusable Pattern
+- 6oOD9I9yvu / pages/section-dGodV-08Gp: Law Firm Demo Pilot — Phoenix and Austin
+- 6oOD9I9yvu / pages/section-32S9q7ahJO: Partnership & Legal Pilot — Working Hub
+- 6oOD9I9yvu / pages/section-WTcx42-mTn: VS Code Workspace Updates — November 20, 2026
+- 5-7Qm834q4 / pages/section-LcsIAuo-3_: ZiaFlow Knowledge Base — Drafts
+- 5-7Qm834q4 / pages/section-ruwPRiQH1W: 03 — Website Audit Frameworks
+- 5-7Qm834q4 / pages/section-VfKJ0aHTK-: 02 — Website Audit Checklists
+- 5-7Qm834q4 / pages/section-Nco6M3ee2W: 05 — SOW Drafts
+- 5-7Qm834q4 / pages/section-i_XJTNLcBA: 04 — SOP Drafts
+- 5-7Qm834q4 / pages/section-maTp4plBmV: 12 — Conflicts and Decisions Needed
+- 5-7Qm834q4 / pages/section--5q8lylZfW: 08 — Client Intake and Discovery
+- 5-7Qm834q4 / pages/section-hGDezur5UH: 09 — QA, Handoff, and Reporting
+- 5-7Qm834q4 / pages/section-481F9L0sJT: 11 — Source Register
+- 5-7Qm834q4 / pages/section-KfKiQjj_YP: 07 — Internal FAQs
+- 5-7Qm834q4 / pages/section-jGj1s29FRR: 10 — Scope, Assumptions, and Exclusions
+- rsckD4VWvm / pages/section-Lqh-NdpGVZ: Close CRM Sales Quickstart — Bitscale Prospects
+- 8i2HoOii2x / pages/section-C4Wl0V1JSN: Operating Rules & Live Commitments
+- 8i2HoOii2x / pages/section-TBGMcxOyC0: Marketing Command Center — ziaflow.com
+- 8i2HoOii2x / pages/section-Bzb3N9IMPG: Close + Superhuman Mail Operating Setup
+- aaCtoBcWtd / pages/section-ArAUPL6-Lg: Close Import Package
+- EQefqKdAac / pages/section-2Niaf0n3b5: ziaflow framework revised — Home
+- EQefqKdAac / pages/section-Bgt5t75Sf3: Finance & Cash Flow
+- EQefqKdAac / pages/section-9T5ak9TpA8: Executive Dashboard & KPIs
+- EQefqKdAac / pages/section-d-MYtU5Qyw: Projects & Client Delivery
+- EQefqKdAac / pages/section-SRLLR9F9jY: Content Calendar & Marketing
+- EQefqKdAac / pages/section-CgkXd2KuTM: SOPs, Prompts & Decision Log
+- EQefqKdAac / pages/section-bY6nDlThC4: Leads, Sales & CRM
+- EQefqKdAac / pages/section-SPiwbDLOpW: ZiaFlow Revenue Engine — Close, BitScale & Funnel Plan
+- EQefqKdAac / pages/section-RowlUPE49w: Data, Analytics & Reporting
+- EQefqKdAac / pages/section-f5qUygsQAa: Strategy, Offers & Plans
+- EQefqKdAac / pages/section-U4FpK-l2t0: LinqApp CSV Import
+- EQefqKdAac / pages/section-HbdAuq8w5m: Untitled page
+- 9cbVoiOISR / pages/section-zw3e6BmKq5: Creative Direction, Content & SEO Plan — Draft
+- 9cbVoiOISR / pages/section-4iVjeDWsBp: Homepage, Services & Pricing Copy Review — Nov 12, 2026 (more blocks)
+- 9cbVoiOISR / pages/section-BcLZotLooz: Sanity Content Ideas — Comparison & Recommendations
+- 78AGZp92uv / pages/section-P6xdnPKFPY: Homepage Copy (/)
+- zdY4Lt7s4f / pages/section-Fkf30beCpH: Website Metrics, Design & Copy Recommendations
+- GYY6QCHNtz / pages/section-2r5xhV9PWZ: Sales email drafts for review (more blocks)
+- il1R_iECJ2 / pages/section-2Niaf0n3b5: ziaflow framework revised — Home
+- il1R_iECJ2 / pages/section-Bgt5t75Sf3: Finance & Cash Flow
+- il1R_iECJ2 / pages/section-9T5ak9TpA8: Executive Dashboard & KPIs
+- il1R_iECJ2 / pages/section-d-MYtU5Qyw: Projects & Client Delivery
+- il1R_iECJ2 / pages/section-SRLLR9F9jY: Content Calendar & Marketing
+- il1R_iECJ2 / pages/section-CgkXd2KuTM: SOPs, Prompts & Decision Log
+- il1R_iECJ2 / pages/section-bY6nDlThC4: Leads, Sales & CRM
+- il1R_iECJ2 / pages/section-RowlUPE49w: Data, Analytics & Reporting
+- il1R_iECJ2 / pages/section-f5qUygsQAa: Strategy, Offers & Plans
+- il1R_iECJ2 / pages/section-U4FpK-l2t0: LinqApp CSV Import
+- hFUP1YJ-fG / pages/section-_PUXv532jz: Superhuman Go — Agents and Connectors
+- xW24tgCZSn / pages/section-oQC60Un2rx: Overview & Connection Rules
+- xW24tgCZSn / pages/section-r-F13KM68K: Weekly Planning & Review
+- xW24tgCZSn / pages/section-mIyfKT-sP3: Monthly Planning & Review
+- xW24tgCZSn / pages/section-eogYx4QX4X: Connected Systems, Usage & Agent Token Plan — Nov 8, 2026
+- vzXcmKF_O8 / pages/section-E_GSChWI60: Start Here — SEO & Website Intelligence
+- vzXcmKF_O8 / pages/section-R5DdAnv9dR: Agent Workflow & Runbook
+- vzXcmKF_O8 / pages/section-Cfus4MiK5g: Weekly Report Template
+- vzXcmKF_O8 / pages/section-KjcTrQvnaD: Interactive Dashboard
+- vzXcmKF_O8 / pages/section-6rww1h1Nqf: Source Data & Metric Definitions
+- vzXcmKF_O8 / pages/section-fmpLzkaKw0: ZiaFlow — Search Baseline & Website Changes
+- hzVaGteglH / pages/section-_j1b67Ufyf: Migration control & verification
+- hzVaGteglH / pages/section-yir1symSWz: ClickUp task archive — imported records
+- hzVaGteglH / pages/section-iNz3B7M-yO: Cleanup decisions & execution log
+- RHY7wTRq7m / pages/section-50Jb15g0c8: Migration status and lean sales operating rules
+- RHY7wTRq7m / pages/section-Tqi2ssnC4n: Task inventory — historical snapshot (partial records)
+- RHY7wTRq7m / pages/section--djfvpHmmP: List and workspace inventory
+- Pt4VEBiZX8 / pages/section-tYyu2BilEa: Clickup Import
+- IkQP4EzHek / pages/section-Fkf30beCpH: Website Metrics, Design & Copy Recommendations
+- IkQP4EzHek / pages/section-dv-NuYrLei: Bing Webmaster Review — November 12, 2026
+- nWXjOdzll- / pages/section-oWqNzTxWOZ: My first AI view
+- 06LoI9ywx4 / pages/section-qCB7YYjs0e: 🛠️ Contest: Build a custom agent and win a trip to San Francisco
+- 06LoI9ywx4 / pages/section-X3pPS07quE: Agent Submission Template
+- 06LoI9ywx4 / pages/section-yvEVhAiANj: Superhuman Docs Agent
+- 06LoI9ywx4 / pages/section-NixnqtpA6S: Agent Submission 2
+- 06LoI9ywx4 / pages/section-WV0x47ZyIF: Agent Submission 1
+- 06LoI9ywx4 / pages/section-ytuaqxr7bp: Notes
+- 06LoI9ywx4 / pages/section-0PXs_x9eMx: Contests — Full Terms and Conditions
+- 06LoI9ywx4 / pages/section-0Yu4JHcRA8: Possible agent scoring
+- 06LoI9ywx4 / pages/section-RIaWacad41: Contest Entries — Descriptions and Verified Tests
+- 06LoI9ywx4 / pages/section-vRNzGlHLmb: Missing Piece — Agent and Contest Demo
+- 06LoI9ywx4 / pages/section-vElJ4HN264: Research Writer — Demo Source Notes
+- 06LoI9ywx4 / pages/section-7vyVi37Hf7: Research Writer — Agent and Verification Demo
+- NoS6G8qbxc / pages/section-sduGfKIEgW: Synthetic Operations Review
+- tft_3By9Z7 / pages/section-fSdb2rNDY0: Untitled page
+- tft_3By9Z7 / pages/section-NyFJLm9LGh: Untitled page
+- N2GF3egKb5 / pages/section-pZSXCVyrHY: Astro Blog Planner
+- JANrQ6KpM_ / pages/section-SBiXWXLD-r: Master Plan & Operating Model
+- JANrQ6KpM_ / pages/section-PdQ608FO4y: Untitled page
+- JANrQ6KpM_ / pages/section-_7V4ziCvMr: OpenSEO parkermarketingandmanagement
+- JANrQ6KpM_ / pages/section-CqDyJrR7cI: Competitor Research
+- JANrQ6KpM_ / pages/section-yh6dVDEfR2: Untitled page
+- JANrQ6KpM_ / pages/section-bHJ_2daJbK: Untitled page
+- JANrQ6KpM_ / pages/section-2SfSW1vdVL: OpenSEO digitalvalley360
+- nAdx0Xj-_p / pages/section-1GqQ6BGfsT: Clarity ingestion — schedule and verification
+- tXjpcZy0a7 / pages/section-C91TR4kbsT: Tool specifications and lead-to-client workflow
+- KD3wDj68EK / pages/section-xLSbYciBpq: Start Here — Client Delivery Guide
+- KD3wDj68EK / pages/section-U7o93l3mqw: 01 — Website Build Checklist (200 tasks)
+- KD3wDj68EK / pages/section-6rnqaswsnJ: 02 — Google Ads Checklist (50 tasks)
+
+## Failed page calls
+
+- 7Yff0Q1Ld2 / pages/section-xTO5NG3cdC: An AEO Experimentation Roadmap: Measure AI Visibility and Qualified Inquiries — timeout
+- 5-7Qm834q4 / pages/section-6VmU0gS5ta: 01 — Client Services Inventory — timeout
+- 5-7Qm834q4 / pages/section-MRaoyoBsl4: 06 — Reusable SOW Components — timeout
+
+## Tables discovered
+
+- Keyword Rankings & Target Queries — 6 rows reported — superhuman://docs/f-ORCORKP9/tables/grid-M8ysgGyF-h (initial row check completed)
+- Technical SEO Health Log — 5 rows reported — superhuman://docs/f-ORCORKP9/tables/grid-sNhE-n3v9d (initial row check completed)
+- Agent Work Queue — 5 rows reported — superhuman://docs/7Yff0Q1Ld2/tables/grid-f3ZUfgc4-_ (initial row check completed)
+- Linear Task Register — 28 rows reported — superhuman://docs/xW24tgCZSn/tables/grid-y4VRwQ4w_k (initial row check completed)
+- GSC Top Queries & Performance — 5 rows reported — superhuman://docs/f-ORCORKP9/tables/grid-KhErF4ZssK (initial row check completed)
+- GSC Indexing & Coverage Audit — 6 rows reported — superhuman://docs/f-ORCORKP9/tables/grid-Z4mIcz1FKu (initial row check completed)
+- GSC Top Pages — 57 rows reported — superhuman://docs/f-ORCORKP9/tables/grid-NuRn3XfYz_ (initial row check completed)
+- GSC Daily Performance — 92 rows reported — superhuman://docs/f-ORCORKP9/tables/grid-dZY6EbRivg (initial row check completed)
+- Table 1 — 5 rows reported — superhuman://docs/f-ORCORKP9/tables/grid-Om7G_vJorL (initial row check completed)
+- People (Extra Header) — 15 rows reported — superhuman://docs/f-ORCORKP9/tables/grid-UJ1hFSyE8k (initial row check completed)
+- Best by Month (Extra Header) — 12 rows reported — superhuman://docs/f-ORCORKP9/tables/grid-V1REzNSdQf (initial row check completed)
+- Meeting Notes — 6 rows reported — superhuman://docs/f-ORCORKP9/tables/grid-6fUs-VUM93 (initial row check completed)
+- Meeting Notes Archive — 6 rows reported — superhuman://docs/f-ORCORKP9/tables/grid-eG1Iyiap6U (initial row check completed)
+- Departments — 6 rows reported — superhuman://docs/f-ORCORKP9/tables/grid-yVh7TxMYb0 (initial row check completed)
+- People (Without Header) — 15 rows reported — superhuman://docs/f-ORCORKP9/tables/grid-t0QB7rNRXt (initial row check completed)
+- Clarity ZiaFlow Dashboard — 81 rows reported — superhuman://docs/f-ORCORKP9/tables/grid-VQABVFVZVM (initial row check completed)
+- Data Table — 3 rows reported — superhuman://docs/f-ORCORKP9/tables/grid-4VUru_lmG0 (initial row check completed)
+- ZiaFlow SEO - Sheet7 — 81 rows reported — superhuman://docs/f-ORCORKP9/tables/grid-wdOi5JBTjC (initial row check completed)
+- Search Performance Overview — 1439 rows reported — superhuman://docs/f-ORCORKP9/tables/grid-gPoLewhFeP (initial row check completed)
+- Content Inventory — 59 rows reported — superhuman://docs/7Yff0Q1Ld2/tables/grid-7MIIR4njuk (initial row check completed)
+- Publishing Workflow — 0 rows reported — superhuman://docs/7Yff0Q1Ld2/tables/grid-jmcNn7M8-X (initial row check completed)
+- Brand Messaging Guidelines — 0 rows reported — superhuman://docs/7Yff0Q1Ld2/tables/grid-18KEwRZXfS (initial row check completed)
+- SEO and KPI Reference — 0 rows reported — superhuman://docs/7Yff0Q1Ld2/tables/grid-ZQbebYrnw- (initial row check completed)
+- Review and Approval Queue — 0 rows reported — superhuman://docs/7Yff0Q1Ld2/tables/grid-L3uTNqiNCs (initial row check completed)
+- File Library — 1 rows reported — superhuman://docs/7Yff0Q1Ld2/tables/grid-2JFy8VMGu6 (initial row check completed)
+- Website Improvement Backlog — 3 rows reported — superhuman://docs/7Yff0Q1Ld2/tables/grid-GBUSEJhqYA (initial row check completed)
+- Bing opportunity labels — user-supplied bands — 9 rows reported — superhuman://docs/7Yff0Q1Ld2/tables/grid-EdCEy4LNqe (initial row check completed)
+- Page Summary Intake — 0 rows reported — superhuman://docs/dKELOJCSiL/tables/grid-j2OQ_Af_jp (initial row check completed)
+- Change Log — 1 rows reported — superhuman://docs/dKELOJCSiL/tables/grid-C9ZDdeq664 (initial row check completed)
+- Table 1 — 11 rows reported — superhuman://docs/6oOD9I9yvu/tables/grid-NGo4CuTcgt (initial row check completed)
+- Marketing Source and Connection Register — 15 rows reported — superhuman://docs/8i2HoOii2x/tables/grid-0kEfUCHNbb (initial row check completed)
+- Marketing Working Scorecard — 8 rows reported — superhuman://docs/8i2HoOii2x/tables/grid-nqqx4J2N2G (initial row check completed)
+- Marketing Chat and Decision Register — 10 rows reported — superhuman://docs/8i2HoOii2x/tables/grid-IcT5Gfxihp (initial row check completed)
+- Marketing SEO and Content Register — 7 rows reported — superhuman://docs/8i2HoOii2x/tables/grid-lSX0WRjYBu (initial row check completed)
+- Marketing Lead Capture Verification Map — 6 rows reported — superhuman://docs/8i2HoOii2x/tables/grid-v6C1yh3_So (initial row check completed)
+- Marketing Asset Index — 10 rows reported — superhuman://docs/8i2HoOii2x/tables/grid-unL1bfSlEI (initial row check completed)
+- KPI Register — 0 rows reported — superhuman://docs/EQefqKdAac/tables/grid-WV1eQuBcWL (initial row check completed)
+- Delivery Work Queue — 0 rows reported — superhuman://docs/EQefqKdAac/tables/grid-Wfous5phXi (initial row check completed)
+- Content Calendar — 4 rows reported — superhuman://docs/EQefqKdAac/tables/grid-Q11TBMTUFn (initial row check completed)
+- Lead Pipeline — 20 rows reported — superhuman://docs/EQefqKdAac/tables/grid-giT123us9v
+- 6a1611fc-6596-479c-b4a0-e93ec64c256e — 221 rows reported — superhuman://docs/EQefqKdAac/tables/grid-qY4qIQFHya
+- Items — 4 rows reported — superhuman://docs/EQefqKdAac/tables/grid-f-f6hucn-F
+- KPI Register — 0 rows reported — superhuman://docs/il1R_iECJ2/tables/grid-WV1eQuBcWL
+- Delivery Work Queue — 0 rows reported — superhuman://docs/il1R_iECJ2/tables/grid-Wfous5phXi
+- Content Calendar — 4 rows reported — superhuman://docs/il1R_iECJ2/tables/grid-Q11TBMTUFn
+- Lead Pipeline — 16 rows reported — superhuman://docs/il1R_iECJ2/tables/grid-giT123us9v
+- 6a1611fc-6596-479c-b4a0-e93ec64c256e — 221 rows reported — superhuman://docs/il1R_iECJ2/tables/grid-qY4qIQFHya
+- Weekly Linear Tasks — 28 rows reported — superhuman://docs/xW24tgCZSn/pages/section-r-F13KM68K/tables/table-Qi-5z7FcF1
+- Monthly Linear Tasks — 28 rows reported — superhuman://docs/xW24tgCZSn/pages/section-mIyfKT-sP3/tables/table-DZ3wC9D9LP
+- Report scorecard — 12 rows reported — superhuman://docs/vzXcmKF_O8/pages/section-Cfus4MiK5g/tables/table-jlOjsIpAaz
+- SEO clicks trend — 0 rows reported — superhuman://docs/vzXcmKF_O8/pages/section-KjcTrQvnaD/tables/table-F6vBYSj1Ne
+- Website sessions trend — 0 rows reported — superhuman://docs/vzXcmKF_O8/pages/section-KjcTrQvnaD/tables/table-jc_BQdvaJW
+- Weekly performance scorecard — 12 rows reported — superhuman://docs/vzXcmKF_O8/pages/section-KjcTrQvnaD/tables/table-eIu-uqjEK-
+- Prioritized actions — 3 rows reported — superhuman://docs/vzXcmKF_O8/pages/section-KjcTrQvnaD/tables/table-qtwU6UiDWX
+- Refresh and QA history — 1 rows reported — superhuman://docs/vzXcmKF_O8/pages/section-KjcTrQvnaD/tables/table-fCAT8EXOnt
+- Selected pages — Clicks (28-day comparison) — 3 rows reported — superhuman://docs/vzXcmKF_O8/pages/section-KjcTrQvnaD/tables/table-f5PTrMmZBG
+- Selected pages — Impressions (28-day comparison) — 3 rows reported — superhuman://docs/vzXcmKF_O8/pages/section-KjcTrQvnaD/tables/table-_wd-rNByB8
+- Selected pages — CTR (28-day comparison) — 3 rows reported — superhuman://docs/vzXcmKF_O8/pages/section-KjcTrQvnaD/tables/table-OE4Phz0-vE
+- Weekly Metric Snapshots — 12 rows reported — superhuman://docs/vzXcmKF_O8/tables/grid-dk9Sa1hhzL
+- Daily Trends — 0 rows reported — superhuman://docs/vzXcmKF_O8/tables/grid-FtEqA3M7-V
+- Opportunities & Actions — 3 rows reported — superhuman://docs/vzXcmKF_O8/tables/grid-rk10u6MLad
+- Run History — 1 rows reported — superhuman://docs/vzXcmKF_O8/tables/grid-G4fw2Px0At
+- ClickUp record migration ledger — 0 rows reported — superhuman://docs/hzVaGteglH/tables/grid-IOr7oJ3j_c
+- ClickUp task summaries — October 29 2026 — 693 rows reported — superhuman://docs/RHY7wTRq7m/tables/grid-DaEZEP7RAt
+- ClickUp Pack vs Zapier — 9 rows reported — superhuman://docs/Pt4VEBiZX8/tables/grid-8u6s__Og8b
+- Table — 3 rows reported — superhuman://docs/nWXjOdzll-/tables/grid-oP0KNMxSsB
+- Contest Submission Tracker — Placeholder — 3 rows reported — superhuman://docs/06LoI9ywx4/tables/grid-9O42Ry7aWO
+- Agent Submission Fields — Placeholder — 4 rows reported — superhuman://docs/06LoI9ywx4/tables/grid-saXq2qep04
+- Copy of Agent Submission Fields — Placeholder — 4 rows reported — superhuman://docs/06LoI9ywx4/tables/grid-MSBx2PJlVU
+- Agent Scores — 34 rows reported — superhuman://docs/06LoI9ywx4/tables/grid-azLxOhP7aq
+- Copy of Agent Submission Fields — Placeholder (Conflict Sat Oct 24 2026:1792884303.732) — 4 rows reported — superhuman://docs/06LoI9ywx4/tables/grid-GXNeKfNi6l
+- Copy of Agent Submission Fields — Placeholder (Conflict Sat Oct 24 2026:1792884303.885) — 4 rows reported — superhuman://docs/06LoI9ywx4/tables/grid-bPqGWsWvFT
+- Table 1 — 10 rows reported — superhuman://docs/06LoI9ywx4/tables/grid-flj9DUlYFv
+- Demo Work Records — 4 rows reported — superhuman://docs/NoS6G8qbxc/tables/grid-orulwI25q1
+- Astro Blog Planner — 4 rows reported — superhuman://docs/N2GF3egKb5/tables/grid-xIgSLxnanN
+- 90-Day Implementation Register — 11 rows reported — superhuman://docs/JANrQ6KpM_/tables/grid-tw04gcfERN
+- Daily Briefing — 6 rows reported — superhuman://docs/JANrQ6KpM_/tables/grid-30mSt9bvvF
+- parkermarketingandmanagement.com-keywords — 10 rows reported — superhuman://docs/JANrQ6KpM_/tables/grid-ySVmAPTgfI
+- backlinks-backlinks-parkermarketingandmanagement.com — 200 rows reported — superhuman://docs/JANrQ6KpM_/tables/grid-D1WNRDGldr
+- backlinks-backlinks-digitalvalley360.com — 50 rows reported — superhuman://docs/JANrQ6KpM_/tables/grid-a4i66XbRbf
+- digitalvalley360.com-keywords — 40 rows reported — superhuman://docs/JANrQ6KpM_/tables/grid-i8yA-vIg_L
+- Website Build — Master Tasks — 200 rows reported — superhuman://docs/KD3wDj68EK/tables/grid-Bh3XuJsugJ
+- Google Ads — Master Tasks — 50 rows reported — superhuman://docs/KD3wDj68EK/tables/grid-dbuWFlPfXN
+

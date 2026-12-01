@@ -8,5 +8,10 @@
     "test": "node --test tests/*.test.js",
     "test:e2e": "node tests/browser.e2e.cjs"
   },
-  "engines": { "node": ">=20" }
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@superhuman/plugins-sdk": "1.22.0"
+  }
 }

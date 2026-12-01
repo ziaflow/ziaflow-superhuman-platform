@@ -1,0 +1,1138 @@
+# Superhuman Docs read-only scan checkpoint — continuation
+
+November 26, 2026. Resume using the page and table URIs below. Contents and cell values were not copied into this file.
+
+Baseline: 829 page entries. Page content: 339 first reads succeeded across 49 documents. 10 attempts need retry; 480 pages remain unattempted.
+21 pages needed later block reads; 19 were fully paginated in this pass and 2 hit the 1,000-block per-page budget or need retry.
+Tables: 288 unique table URIs identified on read pages. 32 nonempty tables were fully row-read, including 1339 paginated additional rows; 7 more reported zero rows in page metadata. 2017 rows returned in total. Other tables have not been row-read.
+schema_explain returned tool not found on retry. These reads do not establish integration health or data freshness. No external writes were made.
+
+## Pages read
+
+- whG81t4a6P/pages/section-TDolsGfg9q — Sales and communications
+- whG81t4a6P/pages/section-8bEiEa5WWf — Knowledge and operating rules
+- f-ORCORKP9/pages/section-gT0EF7ih_z — Overview & Analytics Hub
+- f-ORCORKP9/pages/section-v0yMBnxb5x — AddRow()
+- 7Yff0Q1Ld2/pages/section-arO7eQGBfS — 01 — Start Here & Agent Control Center
+- 7Yff0Q1Ld2/pages/section--HX0Z0v4-g — November 4 — Website, Agents, Content and Connection Status
+- xW24tgCZSn/pages/section-BNoLAj2giw — Linear Task Register
+- whG81t4a6P/pages/section-5PXiQbYhag — Home
+- whG81t4a6P/pages/section-GJFMFRcVip — Website and metrics
+- whG81t4a6P/pages/section-3BJoZWsBfG — Projects and tasks
+- VDfI1CLVzW/pages/section-4gumhKpfrc — Article Summaries and Review
+- f-ORCORKP9/pages/section-mGIrpxOD4A — Google Search Console Data
+- f-ORCORKP9/pages/section-t531yWHGwD — Building Block Definitions
+- f-ORCORKP9/pages/section-WVWOBj6G5b — Sheets
+- f-ORCORKP9/pages/section-NiypMNj9w9 — GetSheetValues()
+- f-ORCORKP9/pages/section-Rhk3iZ4tii — UpdateRow()
+- f-ORCORKP9/pages/section-VD8f1bln7b — Getting Started & Examples
+- f-ORCORKP9/pages/section-mM6PujVs55 — Installing and syncing
+- f-ORCORKP9/pages/section-_cGmQ0d0J2 — Manage your sync
+- f-ORCORKP9/pages/section-opBCJpG6wF — Adding New Rows
+- f-ORCORKP9/pages/section-YIAcpbgP7z — Updating Rows
+- f-ORCORKP9/pages/section-4cxNEmbP63 — Clarity Dashboard
+- f-ORCORKP9/pages/section-q26o_21yXC — ZiaFlow SEO - Sheet7
+- f-ORCORKP9/pages/section-GZRF_Ei-ef — Search Performance Overview
+- f-ORCORKP9/pages/section-Gkvl5dZ7Ux — SEO Service Page Drafts — November 2026
+- 7Yff0Q1Ld2/pages/section-6zzv3nF2LY — 03 — Content Inventory
+- 7Yff0Q1Ld2/pages/section-LMvoSX1l_4 — Blog Planning & Editorial Staging — November 5, 2026
+- 7Yff0Q1Ld2/pages/section-_UACIarSTo — 07 — Publishing Workflow
+- 7Yff0Q1Ld2/pages/section-bAGN9rl5vE — 04 — Brand & Messaging Guidelines
+- 7Yff0Q1Ld2/pages/section-s3OUniJnMt — 05 — SEO & KPI Reference
+- 7Yff0Q1Ld2/pages/section-4WPFgIhT82 — 06 — Review & Approval Queue
+- 7Yff0Q1Ld2/pages/section-0ghsW5NOEC — Draft — ZiaFlow Website Build Overview: Tools, Platforms, Work & Audits
+- 7Yff0Q1Ld2/pages/section-IhN9mv4sca — Draft — ZiaFlow Client-Facing Overview & FAQs
+- 7Yff0Q1Ld2/pages/section-SJtk9_4FGv — 02 — File Library
+- 7Yff0Q1Ld2/pages/section-czcnLOe9op — 08 — Website Improvement Backlog
+- 7Yff0Q1Ld2/pages/section-ZN6Sp0c_oP — Company Info
+- 7Yff0Q1Ld2/pages/section-hLX6IxguDI — Bing AI Performance — Reviewed Opportunity Matrix
+- 7Yff0Q1Ld2/pages/section-qOlcY-lW8e — Sanity Blog Archive — November 5, 2026
+- 7Yff0Q1Ld2/pages/section-XZv_BSrzY_ — Microsoft Clarity: What It Is and Why It Matters for SEO, UX, and UI
+- 7Yff0Q1Ld2/pages/section-gkUXmM1smO — Google Local Service Ads for Electricians: The Phoenix Blueprint for Verified Leads
+- 7Yff0Q1Ld2/pages/section-0Ab3-3T9B3 — AI Website Assistants: How to Evaluate Context, Usability, and Lead Quality
+- 7Yff0Q1Ld2/pages/section-m7xvOPGiUt — Microsoft Ads in 2026: The Complete Guide to Advertising Beyond Google
+- 7Yff0Q1Ld2/pages/section-8jLAo3vRDB — Arizona Service-Area Pages: What to Verify Before Adding ZIP-Code Pages
+- 7Yff0Q1Ld2/pages/section-mvyi1V91Ml — Custom Web Applications for Arizona SMBs: When AI Features Make Sense
+- 7Yff0Q1Ld2/pages/section-CXW0zkLHMF — Phoenix Conversion Rate Optimization: Finding and Fixing Website Conversion Friction
+- 7Yff0Q1Ld2/pages/section-OX65-GgxL9 — Google Search, Microsoft Ads, or LinkedIn: A Channel-Fit Checklist for Arizona Businesses
+- 7Yff0Q1Ld2/pages/section-RyZb-GmGIS — Intelligent Website Assistants: How AI Decreases Bounce Rate & Retains Context
+- 7Yff0Q1Ld2/pages/section-7HojKAaAAX — Marketing Automation for Phoenix SMBs: Connecting Leads, CRM, and Client Intake
+- 7Yff0Q1Ld2/pages/section-unrTwoPXWA — Phoenix AI Web Engineering: Building Custom High-Performance Web Apps for Arizona SMBs
+- 7Yff0Q1Ld2/pages/section-pILBHY7q8M — A Contact Page Visit Is Not a Lead: A Website Tracking Checklist
+- 7Yff0Q1Ld2/pages/section-mbbfGeKoKR — Superhuman Go Review: How AI Agents and Connectors Could Change the Way We Work (additional blocks read)
+- 7Yff0Q1Ld2/pages/section-uadErRf-RF — Microsoft Advertising for B2B Businesses: A Practical Evaluation Framework
+- 7Yff0Q1Ld2/pages/section-zogx6knIUW — Phoenix Conversion Rate Optimization: How Valley Service Businesses Double Inbound Leads
+- dKELOJCSiL/pages/section-jNcip7U-M- — Page Summaries
+- 6oOD9I9yvu/pages/section-sTcJdtWzMC — Start Here — Reuse Register & Change Log
+- 6oOD9I9yvu/pages/section-20F_3hyyjp — Existing Assets & Implementation Status — GitHub Audit (Reported)
+- 6oOD9I9yvu/pages/section-H2gm5dhFKi — Superhuman Go — Agents and Connectors
+- 6oOD9I9yvu/pages/section-ul6V6jUuDX — SEO & Website Agent Workflow — Reusable Pattern
+- 6oOD9I9yvu/pages/section-dGodV-08Gp — Law Firm Demo Pilot — Phoenix and Austin
+- 6oOD9I9yvu/pages/section-32S9q7ahJO — Partnership & Legal Pilot — Working Hub
+- 6oOD9I9yvu/pages/section-WTcx42-mTn — VS Code Workspace Updates — November 20, 2026
+- 5-7Qm834q4/pages/section-LcsIAuo-3_ — ZiaFlow Knowledge Base — Drafts
+- 5-7Qm834q4/pages/section-ruwPRiQH1W — 03 — Website Audit Frameworks
+- 5-7Qm834q4/pages/section-VfKJ0aHTK- — 02 — Website Audit Checklists
+- 5-7Qm834q4/pages/section-Nco6M3ee2W — 05 — SOW Drafts
+- 5-7Qm834q4/pages/section-i_XJTNLcBA — 04 — SOP Drafts
+- 5-7Qm834q4/pages/section-maTp4plBmV — 12 — Conflicts and Decisions Needed
+- 5-7Qm834q4/pages/section--5q8lylZfW — 08 — Client Intake and Discovery
+- 5-7Qm834q4/pages/section-hGDezur5UH — 09 — QA, Handoff, and Reporting
+- 5-7Qm834q4/pages/section-481F9L0sJT — 11 — Source Register
+- 5-7Qm834q4/pages/section-KfKiQjj_YP — 07 — Internal FAQs
+- 5-7Qm834q4/pages/section-jGj1s29FRR — 10 — Scope, Assumptions, and Exclusions
+- rsckD4VWvm/pages/section-Lqh-NdpGVZ — Close CRM Sales Quickstart — Bitscale Prospects
+- 8i2HoOii2x/pages/section-C4Wl0V1JSN — Operating Rules & Live Commitments
+- 8i2HoOii2x/pages/section-TBGMcxOyC0 — Marketing Command Center — ziaflow.com
+- 8i2HoOii2x/pages/section-Bzb3N9IMPG — Close + Superhuman Mail Operating Setup
+- aaCtoBcWtd/pages/section-ArAUPL6-Lg — Close Import Package
+- EQefqKdAac/pages/section-2Niaf0n3b5 — ziaflow framework revised — Home
+- EQefqKdAac/pages/section-Bgt5t75Sf3 — Finance & Cash Flow
+- EQefqKdAac/pages/section-9T5ak9TpA8 — Executive Dashboard & KPIs
+- EQefqKdAac/pages/section-d-MYtU5Qyw — Projects & Client Delivery
+- EQefqKdAac/pages/section-SRLLR9F9jY — Content Calendar & Marketing
+- EQefqKdAac/pages/section-CgkXd2KuTM — SOPs, Prompts & Decision Log
+- EQefqKdAac/pages/section-bY6nDlThC4 — Leads, Sales & CRM
+- EQefqKdAac/pages/section-SPiwbDLOpW — ZiaFlow Revenue Engine — Close, BitScale & Funnel Plan
+- EQefqKdAac/pages/section-RowlUPE49w — Data, Analytics & Reporting
+- EQefqKdAac/pages/section-f5qUygsQAa — Strategy, Offers & Plans
+- EQefqKdAac/pages/section-U4FpK-l2t0 — LinqApp CSV Import
+- EQefqKdAac/pages/section-HbdAuq8w5m — Untitled page
+- 9cbVoiOISR/pages/section-zw3e6BmKq5 — Creative Direction, Content & SEO Plan — Draft
+- 9cbVoiOISR/pages/section-4iVjeDWsBp — Homepage, Services & Pricing Copy Review — Nov 12, 2026 (additional blocks read)
+- 9cbVoiOISR/pages/section-BcLZotLooz — Sanity Content Ideas — Comparison & Recommendations
+- 78AGZp92uv/pages/section-P6xdnPKFPY — Homepage Copy (/)
+- zdY4Lt7s4f/pages/section-Fkf30beCpH — Website Metrics, Design & Copy Recommendations
+- GYY6QCHNtz/pages/section-2r5xhV9PWZ — Sales email drafts for review (additional blocks read)
+- il1R_iECJ2/pages/section-2Niaf0n3b5 — ziaflow framework revised — Home
+- il1R_iECJ2/pages/section-Bgt5t75Sf3 — Finance & Cash Flow
+- il1R_iECJ2/pages/section-9T5ak9TpA8 — Executive Dashboard & KPIs
+- il1R_iECJ2/pages/section-d-MYtU5Qyw — Projects & Client Delivery
+- il1R_iECJ2/pages/section-SRLLR9F9jY — Content Calendar & Marketing
+- il1R_iECJ2/pages/section-CgkXd2KuTM — SOPs, Prompts & Decision Log
+- il1R_iECJ2/pages/section-bY6nDlThC4 — Leads, Sales & CRM
+- il1R_iECJ2/pages/section-RowlUPE49w — Data, Analytics & Reporting
+- il1R_iECJ2/pages/section-f5qUygsQAa — Strategy, Offers & Plans
+- il1R_iECJ2/pages/section-U4FpK-l2t0 — LinqApp CSV Import
+- hFUP1YJ-fG/pages/section-_PUXv532jz — Superhuman Go — Agents and Connectors
+- xW24tgCZSn/pages/section-oQC60Un2rx — Overview & Connection Rules
+- xW24tgCZSn/pages/section-r-F13KM68K — Weekly Planning & Review
+- xW24tgCZSn/pages/section-mIyfKT-sP3 — Monthly Planning & Review
+- xW24tgCZSn/pages/section-eogYx4QX4X — Connected Systems, Usage & Agent Token Plan — Nov 8, 2026
+- vzXcmKF_O8/pages/section-E_GSChWI60 — Start Here — SEO & Website Intelligence
+- vzXcmKF_O8/pages/section-R5DdAnv9dR — Agent Workflow & Runbook
+- vzXcmKF_O8/pages/section-Cfus4MiK5g — Weekly Report Template
+- vzXcmKF_O8/pages/section-KjcTrQvnaD — Interactive Dashboard
+- vzXcmKF_O8/pages/section-6rww1h1Nqf — Source Data & Metric Definitions
+- vzXcmKF_O8/pages/section-fmpLzkaKw0 — ZiaFlow — Search Baseline & Website Changes
+- hzVaGteglH/pages/section-_j1b67Ufyf — Migration control & verification
+- hzVaGteglH/pages/section-yir1symSWz — ClickUp task archive — imported records
+- hzVaGteglH/pages/section-iNz3B7M-yO — Cleanup decisions & execution log
+- RHY7wTRq7m/pages/section-50Jb15g0c8 — Migration status and lean sales operating rules
+- RHY7wTRq7m/pages/section-Tqi2ssnC4n — Task inventory — historical snapshot (partial records)
+- RHY7wTRq7m/pages/section--djfvpHmmP — List and workspace inventory
+- Pt4VEBiZX8/pages/section-tYyu2BilEa — Clickup Import
+- IkQP4EzHek/pages/section-Fkf30beCpH — Website Metrics, Design & Copy Recommendations
+- IkQP4EzHek/pages/section-dv-NuYrLei — Bing Webmaster Review — November 12, 2026
+- nWXjOdzll-/pages/section-oWqNzTxWOZ — My first AI view
+- 06LoI9ywx4/pages/section-qCB7YYjs0e — 🛠️ Contest: Build a custom agent and win a trip to San Francisco
+- 06LoI9ywx4/pages/section-X3pPS07quE — Agent Submission Template
+- 06LoI9ywx4/pages/section-yvEVhAiANj — Superhuman Docs Agent
+- 06LoI9ywx4/pages/section-NixnqtpA6S — Agent Submission 2
+- 06LoI9ywx4/pages/section-WV0x47ZyIF — Agent Submission 1
+- 06LoI9ywx4/pages/section-ytuaqxr7bp — Notes
+- 06LoI9ywx4/pages/section-0PXs_x9eMx — Contests — Full Terms and Conditions
+- 06LoI9ywx4/pages/section-0Yu4JHcRA8 — Possible agent scoring
+- 06LoI9ywx4/pages/section-RIaWacad41 — Contest Entries — Descriptions and Verified Tests
+- 06LoI9ywx4/pages/section-vRNzGlHLmb — Missing Piece — Agent and Contest Demo
+- 06LoI9ywx4/pages/section-vElJ4HN264 — Research Writer — Demo Source Notes
+- 06LoI9ywx4/pages/section-7vyVi37Hf7 — Research Writer — Agent and Verification Demo
+- NoS6G8qbxc/pages/section-sduGfKIEgW — Synthetic Operations Review
+- tft_3By9Z7/pages/section-fSdb2rNDY0 — Untitled page
+- tft_3By9Z7/pages/section-NyFJLm9LGh — Untitled page
+- N2GF3egKb5/pages/section-pZSXCVyrHY — Astro Blog Planner
+- JANrQ6KpM_/pages/section-SBiXWXLD-r — Master Plan & Operating Model
+- JANrQ6KpM_/pages/section-PdQ608FO4y — Untitled page
+- JANrQ6KpM_/pages/section-_7V4ziCvMr — OpenSEO parkermarketingandmanagement
+- JANrQ6KpM_/pages/section-CqDyJrR7cI — Competitor Research
+- JANrQ6KpM_/pages/section-yh6dVDEfR2 — Untitled page
+- JANrQ6KpM_/pages/section-bHJ_2daJbK — Untitled page
+- JANrQ6KpM_/pages/section-2SfSW1vdVL — OpenSEO digitalvalley360
+- nAdx0Xj-_p/pages/section-1GqQ6BGfsT — Clarity ingestion — schedule and verification
+- tXjpcZy0a7/pages/section-C91TR4kbsT — Tool specifications and lead-to-client workflow
+- KD3wDj68EK/pages/section-xLSbYciBpq — Start Here — Client Delivery Guide
+- KD3wDj68EK/pages/section-U7o93l3mqw — 01 — Website Build Checklist (200 tasks)
+- KD3wDj68EK/pages/section-6rnqaswsnJ — 02 — Google Ads Checklist (50 tasks)
+- KD3wDj68EK/pages/section-byNOI7KaSZ — 03 — Instagram & Social Checklist (50 tasks)
+- KD3wDj68EK/pages/section-6w96Rxl9Jm — 04 — Automation, Client Portal & Email Playbook
+- KD3wDj68EK/pages/section-nra8upqgef — 05 — Research Sources & Template Administration
+- KD3wDj68EK/pages/section-GmAUBDYkrY — 06 — ClickUp Recreation Kit & Internal Review
+- lwjcWEk3K4/pages/section-wbPZjjC5rc — Command Center
+- lwjcWEk3K4/pages/section-2xZJo8IoGV — Implementation
+- lwjcWEk3K4/pages/section-jhfynUhlwP — Visual Dashboard
+- lwjcWEk3K4/pages/section-EHI6TaFvjF — Search Performance
+- lwjcWEk3K4/pages/section-2KclHhsdy8 — Website Behavior
+- lwjcWEk3K4/pages/section-LQw_78bxYm — Backlinks
+- lwjcWEk3K4/pages/section-1X6QnkB2SW — KPI Rollout
+- lwjcWEk3K4/pages/section-rOtWS-rzcn — Implementation Progress
+- lwjcWEk3K4/pages/section-h1oNI4d0DI — KPI Tracker
+- lwjcWEk3K4/pages/section-0OZ1fxDdr2 — Data Entry
+- lwjcWEk3K4/pages/section-OHIlcOmPYM — Monthly Scorecard
+- lwjcWEk3K4/pages/section-8Z22TaPMbo — Data Uploads
+- lwjcWEk3K4/pages/section-5oR3WpzFIe — Raw Imports
+- lwjcWEk3K4/pages/section-luI6dJwL5g — Setup
+- 1mPxaIRkWE/pages/section-IsF-TDDe92 — Troy's Website Migration Plan (additional blocks read)
+- ySNAh9cuzI/pages/section-LSMdLGB9y0 — 01 Start Here and Nonnegotiable Gates
+- ySNAh9cuzI/pages/section-IMIc-jtmbL — 02 Qualification and Paid Discovery
+- ySNAh9cuzI/pages/section-t1tQenoPaX — 03 Scope Budget and Waterfall Planning
+- ySNAh9cuzI/pages/section-v9dhP5Bsw0 — 04 Delivery and Client Dependencies
+- ySNAh9cuzI/pages/section-z55T0J3t7X — 05 Changes Decisions and Approvals
+- ySNAh9cuzI/pages/section-G9_t_SK94o — 06 Billing Exposure and Work Pauses
+- ySNAh9cuzI/pages/section-CeGSJLoJCs — 07 Quality Access and Offboarding
+- ySNAh9cuzI/pages/section-TKWNmKVg6P — 08 Systems Automations and Rollout
+- 92il9gQ6ic/pages/section-BEY7IbMH3q — AI Prompt For email
+- 92il9gQ6ic/pages/section-T5WaqL0Nsb — perplexity-ziaflow-gemini-communication-hub-handoff (additional blocks read)
+- 92il9gQ6ic/pages/section-lgmcKSFXR5 — Sublime (additional blocks remain)
+- 92il9gQ6ic/pages/section-wMlbi8Fei3 — Untitled page
+- 92il9gQ6ic/pages/section-BBX_f2n8rQ — ZiaFlow Codex Agent — What To Do and Why (additional blocks read)
+- 7zhYI6J4Ie/pages/section-wbPZjjC5rc — Command Center
+- 7zhYI6J4Ie/pages/section-2xZJo8IoGV — Implementation
+- 7zhYI6J4Ie/pages/section-h1oNI4d0DI — KPI Tracker
+- 7zhYI6J4Ie/pages/section-0OZ1fxDdr2 — Data Entry
+- 7zhYI6J4Ie/pages/section-OHIlcOmPYM — Monthly Scorecard
+- 7zhYI6J4Ie/pages/section-luI6dJwL5g — Setup
+- eDgTb1ZEut/pages/section-92HKWijuys — Jeremy - Andrew Digital Proxy Coda Setup (Simple) (additional blocks read)
+- eDgTb1ZEut/pages/section-YsojtPeV5P — ANDREW_DIGITAL_PROXY_MASTER_PROMPT (additional blocks read)
+- eDgTb1ZEut/pages/section-nnM0w1J05B — ANDREW_EXAMPLES_AND_DECISION_LIBRARY (additional blocks read)
+- eDgTb1ZEut/pages/section-1IW4R66vrA — ANDREW_SEVERAID_KNOWLEDGE_BASE (additional blocks read)
+- eDgTb1ZEut/pages/section-aYeR1Nlhg1 — README_ANDREW_DIGITAL_PROXY
+- eDgTb1ZEut/pages/section-JYrAlkWmIY — Output
+- eDgTb1ZEut/pages/section-3KYyNKwsxU — GO output
+- eDgTb1ZEut/pages/section-GSRKQXoYzs — 📄 Ziaflow SOPs — Project Management (additional blocks read)
+- eDgTb1ZEut/pages/section-s995sWABck — 🏠 Project Dashboard
+- eDgTb1ZEut/pages/section-uWaxi7swT1 — 📋 Master Task Table
+- eDgTb1ZEut/pages/section-4u0KTuJZc5 — FailSafe Meeting
+- eDgTb1ZEut/pages/section-laXqqu1CiE — FailSafe Meeting
+- eDgTb1ZEut/pages/section-FSWfwjU4fs — Andrew Review
+- NCT0DgkYH0/pages/section-qP_ibm41__ — FailSafe Meeting
+- NCT0DgkYH0/pages/section-yD_gcC9o_z — FailSafe Email (additional blocks read)
+- NCT0DgkYH0/pages/section-Fm6gZ5rpwX — SOP
+- NCT0DgkYH0/pages/section-XuPBofp0EJ — SOW
+- NCT0DgkYH0/pages/section-WWqwM5CSbA — NDA
+- NCT0DgkYH0/pages/section-Dosmuo7WZK — WIP Agreement
+- NCT0DgkYH0/pages/section-wWrug1MCcz — Questions For FailSafe
+- NCT0DgkYH0/pages/section-_GqOIIaol0 — FailSafe 2.0 — Executive Summary
+- NCT0DgkYH0/pages/section-1TQ22H0XyF — FailSafe 2.0 Proposal — ZiaFlow (additional blocks read)
+- NCT0DgkYH0/pages/section-GxHWzfmnan — Meeting Summary - Coda
+- 1ytdNtT44I/pages/section-iFd5nfQjFB — Colene
+- 1ytdNtT44I/pages/section-2k7pjEyMmh — Looker Report Update
+- 1ytdNtT44I/pages/section-st_F4z1RVP — Looker Report (additional blocks read)
+- 1ytdNtT44I/pages/section-mwoshac-vQ — Looker Report Edits (additional blocks read)
+- 1ytdNtT44I/pages/section-WYxWjLAKHv — Urgent Update
+- 1ytdNtT44I/pages/section-h6SU3AjOxt — Slack (additional blocks read)
+- 6mCppjPg-s/pages/section-zAVEeKfXW2 — Test Pack
+- gPVx3zWzCF/pages/section-ogBPTDHMSw — Google Properties (additional blocks read)
+- gPVx3zWzCF/pages/section-5thhAO3VYe — Project Task Manager
+- gPVx3zWzCF/pages/section-PUYDFeeal7 — Website HTML
+- gPVx3zWzCF/pages/section-RFe9gIrlAK — The Bio Med Center - Search Console 9-9-26
+- gPVx3zWzCF/pages/section-MUVW875iLV — Untitled page
+- gPVx3zWzCF/pages/section-FHvllkyNnE — Google Search Console Pages
+- gPVx3zWzCF/pages/section-fzOeSdeOkl — Untitled page
+- gPVx3zWzCF/pages/section-P3H00HDD0F — Chart
+- gPVx3zWzCF/pages/section-rdpQtV6bn9 — Queries
+- gPVx3zWzCF/pages/section-svv9QnmKSi — Countries
+- gPVx3zWzCF/pages/section-xPwue8632q — Devices
+- gPVx3zWzCF/pages/section-G-6IrnBMfi — Search appearance
+- gPVx3zWzCF/pages/section-yUiL1AbIVF — Filters
+- zO_aQT6rAt/pages/section-Skeb37VS_c — 01 — Command Center
+- zO_aQT6rAt/pages/section-ER8n6OMZeD — 02 — Clients
+- zO_aQT6rAt/pages/section-s6M7gIQ6lC — 04 — Master Task List
+- zO_aQT6rAt/pages/section-01HPe0drAM — 06 — Meetings and Status Reports
+- zO_aQT6rAt/pages/section-ft3GQHSGiH — 09 — System Administration
+- zO_aQT6rAt/pages/section-9Cmj2X44p7 — Implementation Audit and Archive
+- esLHv_ZUDW/pages/section-IpNhfoYUa6 — Launch calendar
+- esLHv_ZUDW/pages/section--4iAvxIB1J — Steps timeline
+- esLHv_ZUDW/pages/section-AiyxBhh5da — Launch details
+- esLHv_ZUDW/pages/section-_VVukqmjkb — Review center
+- esLHv_ZUDW/pages/section-lHvfoURzef — My reviews
+- esLHv_ZUDW/pages/section-04qzbF_fHk — Design review
+- esLHv_ZUDW/pages/section-U1ktHB76hi — Code review
+- esLHv_ZUDW/pages/section-rmpBfX_IQD — Localization review
+- esLHv_ZUDW/pages/section-4afzjvlMhH — Privacy review
+- IdURQhoQa6/pages/section-kMcgp846Wn — BioMed Notes
+- IdURQhoQa6/pages/section-Vk5nKM3DqU — AI Notes (additional blocks read)
+- IdURQhoQa6/pages/section-fdNoLjAhuY — HTML (additional blocks remain)
+- IdURQhoQa6/pages/section-RRAIhQLI7E — Built With
+- IdURQhoQa6/pages/section-PG1Z-iqoAd — Systems Access Needed
+- IdURQhoQa6/pages/section-303MBbuGq0 — Email Draft
+- IdURQhoQa6/pages/section-YUqaDQ03ON — Email Draft 2
+- IdURQhoQa6/pages/section--pWfKtHM81 — BioMed Center Notes
+- IdURQhoQa6/pages/section-rmYf5ydQdR — Untitled page
+- IdURQhoQa6/pages/section-qsicv7RVvv — Task List
+- IdURQhoQa6/pages/section-IWsh9Lejfg — Google Search Console
+- IdURQhoQa6/pages/section-HICOwAp9TS — SEO Performance Report
+- IdURQhoQa6/pages/section-6ws5XkVpVY — Content Strategy Brief
+- IdURQhoQa6/pages/section-6_a_QNw_mb — Analytics Dashboard
+- IdURQhoQa6/pages/section-ypF3QBqUUZ — Marketing Campaign Reference
+- NJQsUZuE5R/pages/section-wC6724oWO_ — Quarterly YouTube KPIs
+- NJQsUZuE5R/pages/section-6vqU2AZoU7 — Quarter 1 Data
+- NJQsUZuE5R/pages/section-iIU5H_wqN3 — Quarter 2 Data
+- NJQsUZuE5R/pages/section-EloTXFifNb — Quarter 3 Data
+- NJQsUZuE5R/pages/section-2AafkV_Wql — Quarter 4 Data
+- NJQsUZuE5R/pages/section-D9HZUg8Ls0 — About This Doc
+- NJQsUZuE5R/pages/section-fjAUxDpCbn — Viewer Demographics
+- NJQsUZuE5R/pages/section-ucbU6jw-8l — Data
+- NJQsUZuE5R/pages/section-tDwwoYkhrj — Video Traffic Sources
+- NJQsUZuE5R/pages/section-0u8IGvEiIv — YouTube Sources
+- NJQsUZuE5R/pages/section-d23iNl_fLM — Channel Stats by Day
+- c13WXF9Dee/pages/section-xYDOH0ZIZx — Untitled page
+- c13WXF9Dee/pages/section-00Vsp7dtOF — Task Tracker
+- c13WXF9Dee/pages/section-xsSnf5rdAu — Launch checklist
+- c13WXF9Dee/pages/section-4aaRlcog08 — Objectives and Milestones
+- c13WXF9Dee/pages/section-akyR8_VItC — CRM
+- c13WXF9Dee/pages/section-078HNVCWN0 — Timeline
+- c13WXF9Dee/pages/section-ke5ubSiEZs — Pre-meeting prep
+- c13WXF9Dee/pages/section-TJ9U1C_bmN — Timeline with dependencies
+- c13WXF9Dee/pages/section-h6lQ1O5dRf — Untitled page
+- dBrPAZTu8o/pages/section-qbGg1G2Zdn — Test
+- vxIpUh7Xex/pages/section-knobxJD8Ub — App Redesign Project Doc
+- vxIpUh7Xex/pages/section-QNJ96kj3N7 — Master trackers
+- vxIpUh7Xex/pages/section-JqHhFdguXQ — Product Teams
+- vxIpUh7Xex/pages/section-I1fSLXgGpt — Launch Milestones
+- vxIpUh7Xex/pages/section-aJW4WpIbvu — Features
+- vxIpUh7Xex/pages/section-Sopm9tDYGp — Funding Tracker
+- vxIpUh7Xex/pages/section-UeJgz_6svg — Mapping team
+- 7Yff0Q1Ld2/pages/section-xTO5NG3cdC — An AEO Experimentation Roadmap: Measure AI Visibility and Qualified Inquiries
+- 5-7Qm834q4/pages/section-6VmU0gS5ta — 01 — Client Services Inventory
+- 5-7Qm834q4/pages/section-MRaoyoBsl4 — 06 — Reusable SOW Components
+- lwjcWEk3K4/pages/section-74A_i5GD6n — Untitled page
+- gPVx3zWzCF/pages/section-kkgD7pRhW1 — Google Business Profile
+- gPVx3zWzCF/pages/section-0nvWPLCtvu — Google Search Console
+- gPVx3zWzCF/pages/section-Q7FK3bUFNG — Pages
+- zO_aQT6rAt/pages/section-fFqjbEpEkB — 00 — Start Here
+- zO_aQT6rAt/pages/section-BBSbq_M6dp — 03 — Projects
+- zO_aQT6rAt/pages/section-7bemAXB1_1 — 05 — Delivery Workflows
+- zO_aQT6rAt/pages/section-WGbJW0Qoou — 07 — Risks and Issues
+- zO_aQT6rAt/pages/section-UYcyc0N2co — 08 — SOPs and Templates
+- zO_aQT6rAt/pages/section-mCysCzss-R — Typeform
+- esLHv_ZUDW/pages/section-J11_rW23fv — Uber
+- esLHv_ZUDW/pages/section-GLiLavhCzG — App Redesign Project Doc
+- esLHv_ZUDW/pages/section-e1uYGMdmEc — Mapping team
+- esLHv_ZUDW/pages/section-n7GeZ41xuH — Mapping Spec
+- esLHv_ZUDW/pages/section-vKGmOLrqJY — Mapping Tracker
+- esLHv_ZUDW/pages/section-_wT1F7hRmi — Mapping Meetings
+- esLHv_ZUDW/pages/section-TzjDGky2ou — Master trackers
+- esLHv_ZUDW/pages/section-HVfr-T383W — Product Teams
+- esLHv_ZUDW/pages/section-kr295jaUrZ — Launch Milestones
+- esLHv_ZUDW/pages/section-5Zax3djN98 — Features
+- esLHv_ZUDW/pages/section-LlhbrOlan8 — Funding Tracker
+- esLHv_ZUDW/pages/section-ep7cOw5gel — Industrial design team
+- esLHv_ZUDW/pages/section-0gB1KmZj_M — ID Spec
+- esLHv_ZUDW/pages/section-TN7f2TFXaj — ID Tracker
+- esLHv_ZUDW/pages/section-fvvUlNFNDZ — ID Meetings
+- esLHv_ZUDW/pages/section-Da7ORluHo6 — Sensors team
+- esLHv_ZUDW/pages/section-gQSNsFdmFg — Sensor Spec
+- esLHv_ZUDW/pages/section-JciCCMGujy — Sensor Tracker
+- esLHv_ZUDW/pages/section-ShUeKcQeoD — Sensor Meetings
+- esLHv_ZUDW/pages/section-IdB04PUfQy — Packaging team
+- esLHv_ZUDW/pages/section-YQ59jjtdhY — Packaging Spec
+- esLHv_ZUDW/pages/section-fxPqLbB5vO — Packaging Tracker
+- esLHv_ZUDW/pages/section-SIsltY4Bdj — Packaging Meetings
+- esLHv_ZUDW/pages/section-Xr8Nor1bqR — Google
+- esLHv_ZUDW/pages/section-Rd1st6sakW — Define your process
+- esLHv_ZUDW/pages/section-Q64kkiRng5 — Teams
+- esLHv_ZUDW/pages/section-6hN0I7YNBc — Launch step template
+- esLHv_ZUDW/pages/section-ACuwMB2aJL — Press release template
+- esLHv_ZUDW/pages/section-4kO0wTEjE0 — Dashboard template
+- esLHv_ZUDW/pages/section-DjaI2mj579 — Learnings template
+- esLHv_ZUDW/pages/section-TVIhjAyF6t — Rethinking Google's Famous LaunchCal (additional blocks read)
+- esLHv_ZUDW/pages/section-e6drRTAZgn — Launch center
+- esLHv_ZUDW/pages/section-wkFKtYTayR — Add a launch
+
+## Page retries needed
+
+- esLHv_ZUDW/pages/section-2b4U0EVsyv — My Launches — timeout
+- esLHv_ZUDW/pages/section-AASjEcXC2W — All Launches — timeout
+- esLHv_ZUDW/pages/section-GvqFcZNxpI — All Steps — timeout
+- esLHv_ZUDW/pages/section-mt7b8rLgRl — Launched! — timeout
+- esLHv_ZUDW/pages/section-87FAzHZlxa — Launch artifacts — timeout
+- esLHv_ZUDW/pages/section-v-5ADAjUbj — All Insights — timeout
+- esLHv_ZUDW/pages/section-fdPEKWNwBZ — Statuses — timeout
+- esLHv_ZUDW/pages/section-4EiaEXC-x- — Stakeholder center — timeout
+- c13WXF9Dee/pages/section-BOH8UKrOBi — To-do list — MCP internal error
+- c13WXF9Dee/pages/section-4C2xKSvm0I — Task Tracker — MCP internal error
+
+## Pages not yet attempted
+
+- vxIpUh7Xex/pages/section-6BKE8V6Wdq — Mapping Spec
+- vxIpUh7Xex/pages/section-RSJqF7VpsQ — Mapping Tracker
+- vxIpUh7Xex/pages/section-UlnZDGU_lP — Mapping Meetings
+- vxIpUh7Xex/pages/section-Re1x7b3uH8 — Industrial design team
+- vxIpUh7Xex/pages/section-GERhx_Tsmc — ID Spec
+- vxIpUh7Xex/pages/section-7F8xJj4oxC — ID Tracker
+- vxIpUh7Xex/pages/section-Zy9SrZOiR0 — ID Meetings
+- vxIpUh7Xex/pages/section-dAikYW5y8x — Sensors team
+- vxIpUh7Xex/pages/section-I9BqWt8vm5 — Sensor Spec
+- vxIpUh7Xex/pages/section-YewnaFekWY — Sensor Tracker
+- vxIpUh7Xex/pages/section-LCFMAofbaD — Sensor Meetings
+- vxIpUh7Xex/pages/section-LzpewmIqTK — Packaging team
+- vxIpUh7Xex/pages/section-RLWTgaH6XI — Packaging Spec
+- vxIpUh7Xex/pages/section-ByuQJwl7Yn — Packaging Tracker
+- vxIpUh7Xex/pages/section-nTG3DZ_Ft_ — Packaging Meetings
+- PCeeUpIe9n/pages/section-FDZRb6VBeC — Minimum Necessary Requirement
+- PCeeUpIe9n/pages/section-UuZ1apsPWO — Customer.IO HIPAA compliance and privacy regulations
+- PCeeUpIe9n/pages/section-fOFGIBdJL2 — DeepCura Agents
+- PCeeUpIe9n/pages/section-qjmmPJqmFw — Combined Regulation Text of All Rules
+- PCeeUpIe9n/pages/section-FDFi8dg6YJ — Architecting HIPAA-compliant AI agents to safeguard health data with AWS
+- PCeeUpIe9n/pages/section-X-lNhBuOyi — Microsoft General - HIPAA BAA ( May 2025 )
+- PCeeUpIe9n/pages/section-bSxaVXwLtA — BAA Tracker
+- PCeeUpIe9n/pages/section-7tNQESbQKO — HIPAA Breach Notification Checklist
+- PCeeUpIe9n/pages/section-DqCb6wVYPa — HIPAA FAQ (Client-Facing)
+- PCeeUpIe9n/pages/section-PxBVul4jeu — Implementing the (HIPAA) Security Rule
+- rZmkvfIQKe/pages/section-MP3i8VjNCl — MasterClass' Project Launcher
+- rZmkvfIQKe/pages/section-9dunOvLd5W — Project Launch
+- rZmkvfIQKe/pages/section-pitb7rAZlJ — Master Launcher
+- rZmkvfIQKe/pages/section-BpLLatYgFX — Class Launch Summary
+- rZmkvfIQKe/pages/section-rM0CEmViZ4 — Instructors
+- rZmkvfIQKe/pages/section-_koWvSoF6S — Standups
+- rZmkvfIQKe/pages/section-a5bQhLD71i — Team Views
+- rZmkvfIQKe/pages/section-RIaDQcMLV3 — Marketing View
+- rZmkvfIQKe/pages/section-xBbluKwTdO — Engineering View
+- rZmkvfIQKe/pages/section-d1QGwzjINs — Data
+- rZmkvfIQKe/pages/section-u29Uz1zq6_ — Tasks & Predecessors
+- rZmkvfIQKe/pages/section-Eudb1DV20C — People & Teams
+- TAyHRiJxXI/pages/section-eqPvZu6geG — Coda Info
+- TAyHRiJxXI/pages/section-7MQXX033a9 — Untitled page
+- W1O66NMnkI/pages/section-6Wo4gp6Gu4 — CompanionCBD
+- W1O66NMnkI/pages/section-fLpOkCijAr — Untitled page
+- W1O66NMnkI/pages/section-BZqhHFC_9M — Untitled page
+- W1O66NMnkI/pages/section-RQx6ZkrUuP — Untitled page
+- W1O66NMnkI/pages/section-nOUnt85y5C — Get Started
+- W1O66NMnkI/pages/section-u1PA1JlHE1 — Support
+- W1O66NMnkI/pages/section-xLi3G91RRg — Documentation and FAQ
+- W1O66NMnkI/pages/section-2AysVZ6NIc — Untitled page
+- dWxdyV_yOQ/pages/section-GAq5bX8wUQ — Welcome
+- dWxdyV_yOQ/pages/section-adWeePI-OC — Company Homepage
+- dWxdyV_yOQ/pages/section-pNL2jOkUa9 — Why we exist
+- dWxdyV_yOQ/pages/section-F9wM4LwXUV — Calendar
+- dWxdyV_yOQ/pages/section-vhzpRpM0A7 — LaunchCal
+- dWxdyV_yOQ/pages/section-RUtwx1k-Wo — Calendar explained
+- dWxdyV_yOQ/pages/section-Aax1chazON — Communication
+- dWxdyV_yOQ/pages/section-DLVfMGzm_E — Policies
+- dWxdyV_yOQ/pages/section-poxps6UG3p — Locations
+- dWxdyV_yOQ/pages/section-PKvfahbDSw — Meetings
+- dWxdyV_yOQ/pages/section-DTU7ucZntK — Weekly Company
+- dWxdyV_yOQ/pages/section-6D5FBv8ENg — Zoom Recordings
+- dWxdyV_yOQ/pages/section-EjpEFiRpln — Important Conversations
+- dWxdyV_yOQ/pages/section-VQjwHoBIoN — Customers
+- dWxdyV_yOQ/pages/section-JHe0tM-Mew — Product
+- dWxdyV_yOQ/pages/section-n73faUvL9r — Goals
+- dWxdyV_yOQ/pages/section-EvacPPPlRQ — Dashboards
+- dWxdyV_yOQ/pages/section-SDCSIMTzeq — OKRs
+- dWxdyV_yOQ/pages/section-4kZw4KJG2v — (or) Bring another Coda in
+- dWxdyV_yOQ/pages/section-MqWABvz7BY — Roadmap
+- dWxdyV_yOQ/pages/section-wxyMc0D9Xi — Teams
+- dWxdyV_yOQ/pages/section-sB4Phiwbe0 — Product
+- dWxdyV_yOQ/pages/section-Y9z_N7rQLd — R&D Velocity from Jira
+- dWxdyV_yOQ/pages/section-lbTA9DoMhN — Marketing
+- dWxdyV_yOQ/pages/section-8ZzHcggxOK — Sales
+- dWxdyV_yOQ/pages/section-JurDrbOCc5 — Support
+- dWxdyV_yOQ/pages/section-VesEFz0Cpm — Support Communication from Intercom
+- dWxdyV_yOQ/pages/section-eHPoLOilCX — People
+- dWxdyV_yOQ/pages/section-wpod9yQXFq — Hiring Pipeline Greenhouse
+- dWxdyV_yOQ/pages/section-gx_KAQOtbe — IT
+- dWxdyV_yOQ/pages/section-yH624G6v83 — * All staff
+- dWxdyV_yOQ/pages/section-3GeOkWDe_j — Onboarding
+- dWxdyV_yOQ/pages/section-6XgCPQThfD — Welcome to *Company*
+- dWxdyV_yOQ/pages/section-jO0mCbogkM — Learning
+- dWxdyV_yOQ/pages/section-8etSXrpi1q — Read / Watch / Listen
+- dWxdyV_yOQ/pages/section-MmDvVezk42 — First week to dos
+- dWxdyV_yOQ/pages/section-Igca0uuq5W — Tools
+- dWxdyV_yOQ/pages/section-PcUWkqYfFo — FAQs
+- dWxdyV_yOQ/pages/section-q68xHF1Uoy — Dictionary
+- HDXNcEFI-P/pages/section-vkVM7-4rjr — Untitled page
+- daizHF0X2I/pages/section-rgbQs8_v47 — Untitled page
+- Yk8v_qZ-Ff/pages/section-GAq5bX8wUQ — Welcome
+- Yk8v_qZ-Ff/pages/section-adWeePI-OC — Company Homepage
+- Yk8v_qZ-Ff/pages/section-pNL2jOkUa9 — Why we exist
+- Yk8v_qZ-Ff/pages/section-F9wM4LwXUV — Calendar
+- Yk8v_qZ-Ff/pages/section-vhzpRpM0A7 — LaunchCal
+- Yk8v_qZ-Ff/pages/section-RUtwx1k-Wo — Calendar explained
+- Yk8v_qZ-Ff/pages/section-Aax1chazON — Communication
+- Yk8v_qZ-Ff/pages/section-DLVfMGzm_E — Policies
+- Yk8v_qZ-Ff/pages/section-poxps6UG3p — Locations
+- Yk8v_qZ-Ff/pages/section-PKvfahbDSw — Meetings
+- Yk8v_qZ-Ff/pages/section-DTU7ucZntK — Weekly Company
+- Yk8v_qZ-Ff/pages/section-6D5FBv8ENg — Zoom Recordings
+- Yk8v_qZ-Ff/pages/section-EjpEFiRpln — Important Conversations
+- Yk8v_qZ-Ff/pages/section-VQjwHoBIoN — Customers
+- Yk8v_qZ-Ff/pages/section-JHe0tM-Mew — Product
+- Yk8v_qZ-Ff/pages/section-n73faUvL9r — Goals
+- Yk8v_qZ-Ff/pages/section-EvacPPPlRQ — Dashboards
+- Yk8v_qZ-Ff/pages/section-SDCSIMTzeq — OKRs
+- Yk8v_qZ-Ff/pages/section-4kZw4KJG2v — (or) Bring another Coda in
+- Yk8v_qZ-Ff/pages/section-MqWABvz7BY — Roadmap
+- Yk8v_qZ-Ff/pages/section-wxyMc0D9Xi — Teams
+- Yk8v_qZ-Ff/pages/section-sB4Phiwbe0 — Product
+- Yk8v_qZ-Ff/pages/section-Y9z_N7rQLd — R&D Velocity from Jira
+- Yk8v_qZ-Ff/pages/section-lbTA9DoMhN — Marketing
+- Yk8v_qZ-Ff/pages/section-8ZzHcggxOK — Sales
+- Yk8v_qZ-Ff/pages/section-JurDrbOCc5 — Support
+- Yk8v_qZ-Ff/pages/section-VesEFz0Cpm — Support Communication from Intercom
+- Yk8v_qZ-Ff/pages/section-eHPoLOilCX — People
+- Yk8v_qZ-Ff/pages/section-wpod9yQXFq — Hiring Pipeline Greenhouse
+- Yk8v_qZ-Ff/pages/section-gx_KAQOtbe — IT
+- Yk8v_qZ-Ff/pages/section-yH624G6v83 — * All staff
+- Yk8v_qZ-Ff/pages/section-3GeOkWDe_j — Onboarding
+- Yk8v_qZ-Ff/pages/section-6XgCPQThfD — Welcome to *Company*
+- Yk8v_qZ-Ff/pages/section-jO0mCbogkM — Learning
+- Yk8v_qZ-Ff/pages/section-8etSXrpi1q — Read / Watch / Listen
+- Yk8v_qZ-Ff/pages/section-MmDvVezk42 — First week to dos
+- Yk8v_qZ-Ff/pages/section-Igca0uuq5W — Tools
+- Yk8v_qZ-Ff/pages/section-PcUWkqYfFo — FAQs
+- Yk8v_qZ-Ff/pages/section-q68xHF1Uoy — Dictionary
+- T1JQhmmdGl/pages/section-gvMRQX3h2_ — Untitled page
+- nca-dE1yTs/pages/section-MP3i8VjNCl — MasterClass' Project Launcher
+- nca-dE1yTs/pages/section-9dunOvLd5W — Project Launch
+- nca-dE1yTs/pages/section-pitb7rAZlJ — Master Launcher
+- nca-dE1yTs/pages/section-BpLLatYgFX — Class Launch Summary
+- nca-dE1yTs/pages/section-rM0CEmViZ4 — Instructors
+- nca-dE1yTs/pages/section-_koWvSoF6S — Standups
+- nca-dE1yTs/pages/section-a5bQhLD71i — Team Views
+- nca-dE1yTs/pages/section-RIaDQcMLV3 — Marketing View
+- nca-dE1yTs/pages/section-xBbluKwTdO — Engineering View
+- nca-dE1yTs/pages/section-d1QGwzjINs — Data
+- nca-dE1yTs/pages/section-u29Uz1zq6_ — Tasks & Predecessors
+- nca-dE1yTs/pages/section-Eudb1DV20C — People & Teams
+- D1sSkHhyZO/pages/section-knobxJD8Ub — App Redesign Project Doc
+- D1sSkHhyZO/pages/section-QNJ96kj3N7 — Master trackers
+- D1sSkHhyZO/pages/section-JqHhFdguXQ — Product Teams
+- D1sSkHhyZO/pages/section-I1fSLXgGpt — Launch Milestones
+- D1sSkHhyZO/pages/section-aJW4WpIbvu — Features
+- D1sSkHhyZO/pages/section-Sopm9tDYGp — Funding Tracker
+- D1sSkHhyZO/pages/section-UeJgz_6svg — Mapping team
+- D1sSkHhyZO/pages/section-6BKE8V6Wdq — Mapping Spec
+- D1sSkHhyZO/pages/section-RSJqF7VpsQ — Mapping Tracker
+- D1sSkHhyZO/pages/section-UlnZDGU_lP — Mapping Meetings
+- D1sSkHhyZO/pages/section-Re1x7b3uH8 — Industrial design team
+- D1sSkHhyZO/pages/section-GERhx_Tsmc — ID Spec
+- D1sSkHhyZO/pages/section-7F8xJj4oxC — ID Tracker
+- D1sSkHhyZO/pages/section-Zy9SrZOiR0 — ID Meetings
+- D1sSkHhyZO/pages/section-dAikYW5y8x — Sensors team
+- D1sSkHhyZO/pages/section-I9BqWt8vm5 — Sensor Spec
+- D1sSkHhyZO/pages/section-YewnaFekWY — Sensor Tracker
+- D1sSkHhyZO/pages/section-LCFMAofbaD — Sensor Meetings
+- D1sSkHhyZO/pages/section-LzpewmIqTK — Packaging team
+- D1sSkHhyZO/pages/section-RLWTgaH6XI — Packaging Spec
+- D1sSkHhyZO/pages/section-ByuQJwl7Yn — Packaging Tracker
+- D1sSkHhyZO/pages/section-nTG3DZ_Ft_ — Packaging Meetings
+- 5wMnsbZ45M/pages/section-iJCQbi1nSr — Rethinking Google's Famous LaunchCal
+- 5wMnsbZ45M/pages/section-G9fMPM0sEI — Define your process
+- 5wMnsbZ45M/pages/section-COjeFe0Cke — Teams
+- 5wMnsbZ45M/pages/section-D0pHwaR1Qx — Launch step template
+- 5wMnsbZ45M/pages/section-rj4DMjBJ1H — Press release template
+- 5wMnsbZ45M/pages/section-PkHJZx4xGC — Dashboard template
+- 5wMnsbZ45M/pages/section-zXW_wjKU-O — Learnings template
+- 5wMnsbZ45M/pages/section-rGI2aQA9Jj — Launch center
+- 5wMnsbZ45M/pages/section-xqklrfD8u3 — Add a launch
+- 5wMnsbZ45M/pages/section-9ltfC2JX5a — My Launches
+- 5wMnsbZ45M/pages/section-oYHb9P29GU — All Launches
+- 5wMnsbZ45M/pages/section-DENhCdZ8Vs — All Steps
+- 5wMnsbZ45M/pages/section-FcOEhnxppk — Launched!
+- 5wMnsbZ45M/pages/section-ZAZElVEhzR — Launch artifacts
+- 5wMnsbZ45M/pages/section-N0TXcHlOwK — All Insights
+- 5wMnsbZ45M/pages/section-EjjhhGwUAJ — Statuses
+- 5wMnsbZ45M/pages/section-hNfGXixdXU — Review center
+- 5wMnsbZ45M/pages/section-2wj0Q4it2W — My reviews
+- 5wMnsbZ45M/pages/section-_EhZW_vNbI — Design review
+- 5wMnsbZ45M/pages/section-_B8Ry724EG — Code review
+- 5wMnsbZ45M/pages/section-9EEkkKoerX — Localization review
+- 5wMnsbZ45M/pages/section-a8v4KiBeSb — Privacy review
+- 5wMnsbZ45M/pages/section-mUaAZRWk9N — Support documentation
+- 5wMnsbZ45M/pages/section-UPVZEkNqtY — Finance
+- 5wMnsbZ45M/pages/section-NQHHvyCZQX — Marketing
+- 5wMnsbZ45M/pages/section--1lNA4TgjY — Stakeholder center
+- 5wMnsbZ45M/pages/section-AXBcf3B4OG — Launch calendar
+- 5wMnsbZ45M/pages/section-R0Y_24EULK — Steps timeline
+- 5wMnsbZ45M/pages/section-pKWliDWUh0 — Launch details
+- JXIXIhLWsC/pages/section-2kbE537lDJ — Professional Services Client Hub Template
+- JXIXIhLWsC/pages/section-dgu-1hpCt- — Proposal
+- JXIXIhLWsC/pages/section-1Aq_dTRTrV — Solutions Hub
+- JXIXIhLWsC/pages/section-fProA6FTTc — Welcome
+- JXIXIhLWsC/pages/section-vB20GRRjMA — Squad
+- JXIXIhLWsC/pages/section-sa99yDysSQ — Taskboard
+- JXIXIhLWsC/pages/section-PqHoHnJGmn — Meetings & Notes
+- JXIXIhLWsC/pages/section-RYYZsLhifm — Most Recent Meeting
+- JXIXIhLWsC/pages/section-wLJAtQQlQw — Links
+- JXIXIhLWsC/pages/section--JxNZml1l9 — Requirements
+- JXIXIhLWsC/pages/section-IN-D7_SsrB — Users
+- JXIXIhLWsC/pages/section-8q6A_2B1Ol — Workflows
+- JXIXIhLWsC/pages/section-tSi-V0uexn — Schema
+- JXIXIhLWsC/pages/section-p3leUkCaik — Feature Request
+- JXIXIhLWsC/pages/section-kxyu-_qFa0 — Coda Education
+- JXIXIhLWsC/pages/section-F1LeX67Ov4 — Meet Coda
+- JXIXIhLWsC/pages/section-kQ3xXWNyJH — Building Blocks Demo
+- JXIXIhLWsC/pages/section-b7kle-gcgQ — Getting Started in Coda
+- JXIXIhLWsC/pages/section-z2LH1jkVId — Creating a Folder
+- JXIXIhLWsC/pages/section-BsR8nRYd8z — Creating a Doc
+- JXIXIhLWsC/pages/section-rQdIjZlQkf — Sharing Content
+- JXIXIhLWsC/pages/section-qkAZrBknUw — Doc Sharing Settings
+- JXIXIhLWsC/pages/section-5b-zyP-ymL — Admin
+- JXIXIhLWsC/pages/section-KdHlRRG5JZ — [Checklist for Doc Setup]
+- JXIXIhLWsC/pages/section-rzJkMnFvF0 — Variables
+- JXIXIhLWsC/pages/section-KfRO8IiHJd — Controls
+- JXIXIhLWsC/pages/section-jSq59IAaXD — Base Tables
+- JXIXIhLWsC/pages/section-apVTYdlXq- — All Tasks
+- JXIXIhLWsC/pages/section-bZ2JKGD2pp — Task Selects
+- JXIXIhLWsC/pages/section-NBqq5SU0EW — All Meetings
+- JXIXIhLWsC/pages/section-0DRvqLOfBo — All Meeting Types
+- JXIXIhLWsC/pages/section-TUJM37XPbJ — All Milestones
+- JXIXIhLWsC/pages/section-UIt40Z0_8M — All Milestone Stages
+- JXIXIhLWsC/pages/section--hQ3YvyYen — All Personas
+- JXIXIhLWsC/pages/section-L0N_X9kyER — All Company
+- JXIXIhLWsC/pages/section-hw0PDuNyut — All Workflow Types
+- JXIXIhLWsC/pages/section-ktyM59_qiL — All Retro Reflections
+- JXIXIhLWsC/pages/section-UApsWasD59 — Job Stories
+- JXIXIhLWsC/pages/section-4l3ubI1HUK — Brand DNA & Wiki
+- JXIXIhLWsC/pages/section-TT-jNa3q6x — AI Content Lab
+- JXIXIhLWsC/pages/section-KUoYjQBY5w — Untitled page
+- JXIXIhLWsC/pages/section-2k8IqVgHUy — ZiaFlow Basic Client Info Sheet
+- JXIXIhLWsC/pages/section-8XKvXNorR6 — Guides
+- JXIXIhLWsC/pages/section-Zaf28diFJc — Document Generation
+- JXIXIhLWsC/pages/section-vFUvrg-1lu — Document Generation
+- JXIXIhLWsC/pages/section-DOE9_lBKPL — Sample
+- JXIXIhLWsC/pages/section-Dp2GwhpK74 — Contracts
+- JXIXIhLWsC/pages/section-t1PISK-8h0 — Contractor
+- JXIXIhLWsC/pages/section-81-M-M6ZAp — Sample templates
+- JXIXIhLWsC/pages/section-Ha0xJ4Oyo_ — Privacy Policy
+- 5JnvQ5jOX8/pages/section-Y5tsThIt5t — Marketing content planner with AI
+- 5JnvQ5jOX8/pages/section-q3Ht1yzXHJ — Explain
+- 5JnvQ5jOX8/pages/section-LKA4wOxq9D — Guides
+- 5JnvQ5jOX8/pages/section-iq5f0_5_oI — Document Generation
+- 5JnvQ5jOX8/pages/section-T8dV5xgCq2 — Sample
+- 5JnvQ5jOX8/pages/section-lr3rZ5Kf3U — Contracts
+- 5JnvQ5jOX8/pages/section-Tn04-oeXLn — Contractor
+- 5JnvQ5jOX8/pages/section-izOwkAEPg9 — Sample templates
+- 5JnvQ5jOX8/pages/section-da4GcdOOsZ — Privacy Policy
+- 5JnvQ5jOX8/pages/section-CNOanpwP5L — Terms of use
+- Lwokyq9Wh0/pages/section-QiueUxTf-J — Discussion topics
+- IA5XSVL38M/pages/section-gjtMmNf947 — Untitled page
+- WgBZtyUDSD/pages/section-YaR22EGijF — Page 1
+- WgBZtyUDSD/pages/section-eN-7gRdMgp — Page 2
+- WgBZtyUDSD/pages/section-kcpvDRP9Zt — Page 3
+- G5jt8ZveBY/pages/section-OZnPjlTiyZ — Mutual action plan
+- G5jt8ZveBY/pages/section-CuGAUceM-G — Milestone tracker
+- G5jt8ZveBY/pages/section-sDSDVitCR6 — Discussion tracker
+- G5jt8ZveBY/pages/section-0zUamkzEWo — Setup Instructions
+- x9Zbfs1kVC/pages/section-nyZcRFRetp — Product team hub
+- x9Zbfs1kVC/pages/section-Xkq0ENt9tO — Project tracker
+- x9Zbfs1kVC/pages/section-jps69U6KaE — Standup meeting
+- x9Zbfs1kVC/pages/section-NqtyHOkUOm — PRD
+- x9Zbfs1kVC/pages/section-LNC8frlGcF — More tools
+- x9Zbfs1kVC/pages/section-l78gjsiq1K — Figma design
+- x9Zbfs1kVC/pages/section-jsaeJWCPgy — Miro brainstorm
+- x9Zbfs1kVC/pages/section-hV2lVGegXX — GSheets model
+- X_MMPdoyaM/pages/section-9Txx9XIZHK — Website Discussion Jan 15
+- X_MMPdoyaM/pages/section-oOwN497ucQ — Discuss-Website-5807d35f-2d79
+- X_MMPdoyaM/pages/section-d_CZDbYBrB — Task tracker
+- X_MMPdoyaM/pages/section-PKKXVPsFJt — Saddle Rock Website Design Notes
+- X_MMPdoyaM/pages/section-5xGbyLTaES — Untitled page
+- X_MMPdoyaM/pages/section-wSj3Z3pfED — Teamwork 2/6/26
+- X_MMPdoyaM/pages/section-6pzzTakjbv — Cadence
+- X_MMPdoyaM/pages/section-uKx18p3WlL — Fireflies
+- X_MMPdoyaM/pages/section-6xz7ENCKDw — Untitled page
+- X_MMPdoyaM/pages/section-2CXfQfjaJm — Limited Access Saddle Rock Website Plan
+- X_MMPdoyaM/pages/section-EIV8a5mb0J — Limited Access Saddle Rock Website Plan
+- X_MMPdoyaM/pages/section-p7ESr5wDVC — Webflow
+- X_MMPdoyaM/pages/section-u_3Mp-DhB8 — Saddle rock history
+- 4VcovDTSpM/pages/section-nyZcRFRetp — Product team hub
+- 4VcovDTSpM/pages/section-Xkq0ENt9tO — Project tracker
+- 4VcovDTSpM/pages/section-jps69U6KaE — Standup meeting
+- 4VcovDTSpM/pages/section-NqtyHOkUOm — PRD
+- 4VcovDTSpM/pages/section-LNC8frlGcF — More tools
+- 4VcovDTSpM/pages/section-l78gjsiq1K — Figma design
+- 4VcovDTSpM/pages/section-jsaeJWCPgy — Miro brainstorm
+- 4VcovDTSpM/pages/section-hV2lVGegXX — GSheets model
+- 4VcovDTSpM/pages/section-GMLsNqoQDE — Task Tracker
+- 4VcovDTSpM/pages/section-OcpNYh0sxb — Webflow
+- 4VcovDTSpM/pages/section-KDAzVOWsAX — Contacts
+- 4VcovDTSpM/pages/section-D1LmQdtrlm — Saddle Rock legal Thu Jan 29, 2026 12:30pm - 1:30pm (MST)
+- 4VcovDTSpM/pages/section-0v946xQPeL — Google
+- 4VcovDTSpM/pages/section-aMvWq_3_XX — Teamwork
+- 4VcovDTSpM/pages/section-eM_qBz_GhQ — Phase 1 - Step 1:
+- 4VcovDTSpM/pages/section-AIU68qFOkM — Phase 1 - Step 2:
+- 4VcovDTSpM/pages/section-Tdh1XcBANN — Slack
+- 4VcovDTSpM/pages/section-aG8tEGtp3F — Internal Saddle
+- 4VcovDTSpM/pages/section-ihJe05hWXD — Colene
+- 4VcovDTSpM/pages/section-FgabgBiT-a — Untitled page
+- 4VcovDTSpM/pages/section-FjZQWF9CMx — Support
+- 4VcovDTSpM/pages/section-417dfiVgzj — Documentation and FAQ
+- 4VcovDTSpM/pages/section-bs4Hnqd9SJ — About Packwhale
+- 4VcovDTSpM/pages/section-zu_GjLtFXJ — Untitled page
+- 4VcovDTSpM/pages/section-dn_75ovcJ4 — Destiny
+- 4VcovDTSpM/pages/section-Lzz9mA4N8R — Mary
+- 4VcovDTSpM/pages/section-bKqNKgQtlP — Christy and Joe
+- 4VcovDTSpM/pages/section-Eiro3ssZil — Christy
+- 4VcovDTSpM/pages/section-dOzy_VyduY — Ask Fred
+- 4VcovDTSpM/pages/section-YnFKARxewg — Screenshots task
+- 4VcovDTSpM/pages/section-AaJRTG8VH3 — Jan 29
+- 4VcovDTSpM/pages/section-hVqUSEht3B — Dashboard
+- 4VcovDTSpM/pages/section-dTBkmcgtHn — Untitled page
+- 4VcovDTSpM/pages/section-8qLwS5iEB6 — GA
+- 4VcovDTSpM/pages/section-in4N-DzPJk — Untitled page
+- 4VcovDTSpM/pages/section-tItvSLSeS6 — Privacy Policy
+- 4VcovDTSpM/pages/section-o2FB7B_z_V — Terms of use
+- 4VcovDTSpM/pages/section-hKCSvhWLvW — UTI Queries
+- 4VcovDTSpM/pages/section-0Yzx8usw4h — jeremy-sanchez-ziaflow-cadence  Slack Notes
+- 4VcovDTSpM/pages/section-skm_18DfwL — File/Notes Links
+- 4VcovDTSpM/pages/section-B556VOW6qD — Perplexity Threads
+- 4VcovDTSpM/pages/section-HIKLu5dMoL — Ziaflow v. Cadence SEO - Full Case Summary & Timeline
+- 4VcovDTSpM/pages/section-V7yfrkxW5S — Saddle rock history
+- 4VcovDTSpM/pages/section-gQ-qBwfNmf — Christy Olsen — Business Psychological Profile
+- 4VcovDTSpM/pages/section-TB4NEBHH3q — Joe Collins — Business Psychological Profile
+- 4VcovDTSpM/pages/section-D_x-QOYncr — Ziaflow — Client Engagement Best Practices
+- 4VcovDTSpM/pages/section-mOhUTFQBHJ — Accounts
+- 4VcovDTSpM/pages/section-2f9PD60rs0 — CadenceSEO — Timeline of Events
+- 4VcovDTSpM/pages/section-ow9JzoZjF0 — CadenceSEO — Summary of Events
+- 4VcovDTSpM/pages/section-wl3fRxlJI3 — Promised vs. Delivered — CadenceSEO Projects
+- WF8dDNqdii/pages/section-H449fH4NJY — Superhuman Evolving Plans Community Roundtable Dory
+- TzdXciKebY/pages/section-aGVJavch-t — Untitled page
+- WV_GDXi_NZ/pages/section-9ybKoo5uo_ — AI Testing
+- -Kk1JpbH6o/pages/section-gMJt2nEfvt — Saddle Rock - Figma design tasks
+- HY55M8AlE0/pages/section-DUAD4c5oLx — Untitled page
+- HY55M8AlE0/pages/section-__kkgbC2I5 — Untitled page
+- HY55M8AlE0/pages/section-2MKakptq0H — Untitled page
+- HY55M8AlE0/pages/section-Estjn-TgbU — Untitled page
+- HY55M8AlE0/pages/section-NPAhrinYKK — Untitled page
+- nn3hZ4jUui/pages/section-xB4Ad_4n_b — Brainstorming with AI
+- zdl_knQwj5/pages/section-g2BCqLYesd — Untitled page
+- zdl_knQwj5/pages/section-d74J8BGVKQ — Engineering
+- zdl_knQwj5/pages/section-IfhcWIaq9G — Sales
+- zdl_knQwj5/pages/section-UU2_KVQTsL — Finance
+- zdl_knQwj5/pages/section-XX4eWk-Mop — Analytics
+- zdl_knQwj5/pages/section-GsVYT8Pijs — Marketing
+- zdl_knQwj5/pages/section-RgKPEUjN0e — New Task
+- zdl_knQwj5/pages/section-_Xv9j3TYiU — Untitled sync page
+- zdl_knQwj5/pages/section-ZceXQD_NhV — Untitled page embed
+- zdl_knQwj5/pages/section-rD8zl28vb0 — Tasklist
+- sUdUvu4exC/pages/section-eSBIr_Ga9T — Team members
+- sUdUvu4exC/pages/section-4H1y1p7nM7 — Untitled page
+- 9ZIisy3odq/pages/section-6nGW9Y2cGE — Decision Template
+- 7gsWscq2fh/pages/section-ZyRSzaGLio — Quarterly Plus OKRs
+- 7gsWscq2fh/pages/section-airm2IxiyJ — Key Challenges
+- 7gsWscq2fh/pages/section-pz1JQUoM0c — Big Bets
+- 7gsWscq2fh/pages/section-dE_rxT9jxV — Team OKRs writeup
+- 7gsWscq2fh/pages/section-oauQbif6ON — All OKRs
+- EyrIefcqRr/pages/section-eXqSeatcQb — Welcome to your playground doc!
+- EyrIefcqRr/pages/section-5icTc3GwMj — My tasks
+- EyrIefcqRr/pages/section-KhH045FOCv — Notes and ideas
+- EyrIefcqRr/pages/section-KVTf6vmQKw — Notes for Coda
+- EyrIefcqRr/pages/section-6RObLiI2St — Untitled page
+- DSZm-d26UQ/pages/section-RTEJh_9JYo — Untitled page
+- b_aYmpC5Ks/pages/section-gMJt2nEfvt — Figma design tasks
+- 8t_LfxLAj0/pages/section-vh_rYDlOt4 — Executive summary
+- 8t_LfxLAj0/pages/section-8K4XcFNW-u — Account research
+- 8t_LfxLAj0/pages/section-qUftFY1u1M — Account team plan
+- 8t_LfxLAj0/pages/section-d-eknK9HKq — Account details
+- 8t_LfxLAj0/pages/section-4jz1Ssug8l — Salesforce setup
+- 8t_LfxLAj0/pages/section-fvaIZihWKQ — Meeting notes (Salesforce)
+- 8t_LfxLAj0/pages/section-ck3PNURpYK — Opportunities (Salesforce)
+- 8t_LfxLAj0/pages/section-e9jzdGsTl4 — Stakeholder mapping (Salesforce)
+- h4BaodbnDg/pages/section-3Xx3Hbb5VI — Untitled page
+- iD7B9K8WOy/pages/section-Y5tsThIt5t — Marketing content planner with AI
+- ehYZDskjQD/pages/section-fOua1OlxKP — Team links
+- L7Lj64RPGv/pages/section-su77M5lx9N — Content library
+- T3ushMLM3j/pages/section-wc27tahDAF — Open LinkedIn profiles
+- 8OEkaYSMud/pages/section-I9J5NS1t7l — Spotify music
+- mzeH_Rli_9/pages/section-gz47Kh1EQM — To-do list
+- uOXCM-kIU2/pages/section-Y5tsThIt5t — Content calendar
+- T3qYs9_mpc/pages/section-aaWYfOehw7 — Project dashboard
+- qZDZfzhWB6/pages/section-YJgT75c-2m — Welcome
+- qZDZfzhWB6/pages/section-IvZVhxyIoy — Getting started
+- qZDZfzhWB6/pages/section-t_Keek_i08 — Connecting to Coda MCP
+- qZDZfzhWB6/pages/section-484G7pqGv2 — Connecting to Coda MCP
+- qZDZfzhWB6/pages/section-isU6VJFR11 — Quick start guide
+- qZDZfzhWB6/pages/section-oHN7PhGrZd — Using the MCP
+- qZDZfzhWB6/pages/section-RT6JouvrDA — Use Cases
+- qZDZfzhWB6/pages/section-lzj_YtxbuO — Best practices
+- qZDZfzhWB6/pages/section-xIf7G08Npi — Tools and endpoints
+- qZDZfzhWB6/pages/section-a7N3QTUEYV — Known limitations & issues
+- qZDZfzhWB6/pages/section-ilJlvNz4Rz — Resources and info
+- qZDZfzhWB6/pages/section-hp-nzXBezk — Roadmap & timeline
+- qZDZfzhWB6/pages/section-ScfCZV3KAr — Security recommendations
+- qZDZfzhWB6/pages/section-_sXkVGKOn5 — Get help
+- qZDZfzhWB6/pages/section--U8ZtiVN6R — FAQs & Troubleshooting
+- qZDZfzhWB6/pages/section-TJjggRUCSb — Submit bugs and feedback
+- qZDZfzhWB6/pages/section-1_Y0hPfCzi — Success Stories
+- qZDZfzhWB6/pages/section-oUzQ4WUmdT — Backend
+- qZDZfzhWB6/pages/section-Xim77VQbXw — Controls for Quick start guide
+- qZDZfzhWB6/pages/section-26aOOw3XH1 — Quick start 2
+- GV2oV4Ek4g/pages/section-Y5tsThIt5t — Marketing content planner
+- GV2oV4Ek4g/pages/section-FsRunNA9ag — Innovaquartz
+- GV2oV4Ek4g/pages/section-kQRiCCPGSE — Trimedyne
+- GV2oV4Ek4g/pages/section-tGS60YgvCc — Google
+- GV2oV4Ek4g/pages/section-_fFPLi-kPg — Search Console
+- GV2oV4Ek4g/pages/section-oGKN3wnFPT — Search Console
+- GV2oV4Ek4g/pages/section-DoOFOmrera — Google Analytics
+- GV2oV4Ek4g/pages/section-5-ACDoTR0H — Clarity
+- GV2oV4Ek4g/pages/section-hdvQqwi7Hq — Error logs
+- GV2oV4Ek4g/pages/section-GPdKOtm8zh — Untitled page
+- GV2oV4Ek4g/pages/section-__Eyn_E301 — Brand DNA & Wiki
+- GV2oV4Ek4g/pages/section-ydaJuxiggY — AI Content Lab
+- GV2oV4Ek4g/pages/section-SZDkxdDTqj — Untitled page
+- esLHv_ZUDW/pages/section-f_k-PVPrii — Support documentation
+- esLHv_ZUDW/pages/section--C6BsCx4Mz — Finance
+- esLHv_ZUDW/pages/section-F0pKGpL00G — Marketing
+- esLHv_ZUDW/pages/section-5a_rC9sH1l — Figma
+- esLHv_ZUDW/pages/section-CMcZoX-0Ef — An inside look at how Figma ships product
+- esLHv_ZUDW/pages/section-ICCSBDor6c — Product roadmap
+- esLHv_ZUDW/pages/section-LWk8WYT3rY — Editor team
+- esLHv_ZUDW/pages/section-YEOCOUBt6r — Prototyping team
+- esLHv_ZUDW/pages/section-BVmRjFCMNk — Wiki
+- esLHv_ZUDW/pages/section-VgoPQEXjUw — Welcome
+- esLHv_ZUDW/pages/section-tTmuKUkyDS — Company Homepage
+- esLHv_ZUDW/pages/section-qCDF2juz3- — Why we exist
+- esLHv_ZUDW/pages/section-O8OvjfPvXb — Calendar
+- esLHv_ZUDW/pages/section-X_7VyISmZW — LaunchCal
+- esLHv_ZUDW/pages/section-X3GVjMYaCp — Calendar explained
+- esLHv_ZUDW/pages/section-jwNCc7fepd — Communication
+- esLHv_ZUDW/pages/section-ykjMY9U9bW — Policies
+- esLHv_ZUDW/pages/section-FudYNrzvhP — Locations
+- esLHv_ZUDW/pages/section-PqY6YqP3Zq — Meetings
+- esLHv_ZUDW/pages/section-zfKY8xi_Of — Weekly Company
+- esLHv_ZUDW/pages/section-9xf-0RQaab — Zoom Recordings
+- esLHv_ZUDW/pages/section-vN7TGWPqdX — Important Conversations
+- esLHv_ZUDW/pages/section-KyM3RbKrfo — Customers
+- esLHv_ZUDW/pages/section-cmWdUr250z — Product
+- esLHv_ZUDW/pages/section--9zNFsUnp0 — Goals
+- esLHv_ZUDW/pages/section-NdZNyEmVsh — Dashboards
+- esLHv_ZUDW/pages/section-pZU53E076V — OKRs
+- esLHv_ZUDW/pages/section-Dp-ClvhlzX — (or) Bring another Coda in
+- esLHv_ZUDW/pages/section-B2xC8yYg7k — Roadmap
+- esLHv_ZUDW/pages/section-TPWGvTYOTP — Teams
+- esLHv_ZUDW/pages/section-3vPD47RVz- — Product
+- esLHv_ZUDW/pages/section-LMC-wioKhH — R&D Velocity from Jira
+- esLHv_ZUDW/pages/section-U8iDuxscmX — Marketing
+- esLHv_ZUDW/pages/section-8bVvoVCgl9 — Sales
+- esLHv_ZUDW/pages/section-rSJ-jMYVhI — Support
+- esLHv_ZUDW/pages/section-fBLUKJ9sqF — Support Communication from Intercom
+- esLHv_ZUDW/pages/section-45VCd4-Xhs — People
+- esLHv_ZUDW/pages/section-AWYaroq0pV — Hiring Pipeline Greenhouse
+- esLHv_ZUDW/pages/section-pk__gGETiU — IT
+- esLHv_ZUDW/pages/section-xvBmdA1_r3 — * All staff
+- esLHv_ZUDW/pages/section-Z7PW_-mhy3 — Onboarding
+- esLHv_ZUDW/pages/section-UDcYlzQCgi — Welcome to *Company*
+- esLHv_ZUDW/pages/section-322yMrG0k7 — Learning
+- esLHv_ZUDW/pages/section-MiStSNOdjD — Read / Watch / Listen
+- esLHv_ZUDW/pages/section-9brKuNvEdk — First week to dos
+- esLHv_ZUDW/pages/section-T7vMFkF58u — Tools
+- esLHv_ZUDW/pages/section-fHjyr7JZa1 — FAQs
+- esLHv_ZUDW/pages/section-oCrDW4kFxM — Dictionary
+- esLHv_ZUDW/pages/section-JrcGU5CF-Q — Document
+- esLHv_ZUDW/pages/section-kUXC2WLCFF — Guides
+- esLHv_ZUDW/pages/section-UCg3VPVwsP — Document Generation
+- esLHv_ZUDW/pages/section-7COA-yjiaS — Document Generation
+- esLHv_ZUDW/pages/section-Q-dApW7sbK — Sample
+- esLHv_ZUDW/pages/section-HqpOiz6DIJ — Contracts
+- esLHv_ZUDW/pages/section-D1g6V5HYUC — Contractor
+- esLHv_ZUDW/pages/section-edp1o6L1j8 — Sample templates
+- esLHv_ZUDW/pages/section-LnfdTAK_Au — Privacy Policy
+- esLHv_ZUDW/pages/section-G5FE2k_UuP — Terms of use
+- y2sFzcDLyB/pages/section-e0zjxPedpo — An inside look at how Figma ships product
+- y2sFzcDLyB/pages/section-DdCDyrATG3 — Product roadmap
+- y2sFzcDLyB/pages/section-34HluVS4MD — Editor team
+- y2sFzcDLyB/pages/section-woRUUyNo7w — Prototyping team
+- JXIXIhLWsC/pages/section-vf7RE4DJT4 — Terms of use
+- lnEfmgCnE6/pages/section-8mFj91Gytv — GitHub pull request tracker
+
+## Tables discovered
+
+- Keyword Rankings & Target Queries — 6 rows reported — superhuman://docs/f-ORCORKP9/tables/grid-M8ysgGyF-h — rows read
+- Technical SEO Health Log — 5 rows reported — superhuman://docs/f-ORCORKP9/tables/grid-sNhE-n3v9d — rows read
+- Agent Work Queue — 5 rows reported — superhuman://docs/7Yff0Q1Ld2/tables/grid-f3ZUfgc4-_ — rows read
+- Linear Task Register — 28 rows reported — superhuman://docs/xW24tgCZSn/tables/grid-y4VRwQ4w_k — rows read
+- GSC Top Queries & Performance — 5 rows reported — superhuman://docs/f-ORCORKP9/tables/grid-KhErF4ZssK — rows read
+- GSC Indexing & Coverage Audit — 6 rows reported — superhuman://docs/f-ORCORKP9/tables/grid-Z4mIcz1FKu — rows read
+- GSC Top Pages — 57 rows reported — superhuman://docs/f-ORCORKP9/tables/grid-NuRn3XfYz_ — rows read
+- GSC Daily Performance — 92 rows reported — superhuman://docs/f-ORCORKP9/tables/grid-dZY6EbRivg — rows read
+- Table 1 — 5 rows reported — superhuman://docs/f-ORCORKP9/tables/grid-Om7G_vJorL — rows read
+- People (Extra Header) — 15 rows reported — superhuman://docs/f-ORCORKP9/tables/grid-UJ1hFSyE8k — rows read
+- Best by Month (Extra Header) — 12 rows reported — superhuman://docs/f-ORCORKP9/tables/grid-V1REzNSdQf — rows read
+- Meeting Notes — 6 rows reported — superhuman://docs/f-ORCORKP9/tables/grid-6fUs-VUM93 — rows read
+- Meeting Notes Archive — 6 rows reported — superhuman://docs/f-ORCORKP9/tables/grid-eG1Iyiap6U — rows read
+- Departments — 6 rows reported — superhuman://docs/f-ORCORKP9/tables/grid-yVh7TxMYb0 — rows read
+- People (Without Header) — 15 rows reported — superhuman://docs/f-ORCORKP9/tables/grid-t0QB7rNRXt — rows read
+- Clarity ZiaFlow Dashboard — 81 rows reported — superhuman://docs/f-ORCORKP9/tables/grid-VQABVFVZVM — rows read
+- Data Table — 3 rows reported — superhuman://docs/f-ORCORKP9/tables/grid-4VUru_lmG0 — rows read
+- ZiaFlow SEO - Sheet7 — 81 rows reported — superhuman://docs/f-ORCORKP9/tables/grid-wdOi5JBTjC — rows read
+- Search Performance Overview — 1439 rows reported — superhuman://docs/f-ORCORKP9/tables/grid-gPoLewhFeP — rows read
+- Content Inventory — 59 rows reported — superhuman://docs/7Yff0Q1Ld2/tables/grid-7MIIR4njuk — rows read
+- Publishing Workflow — 0 rows reported — superhuman://docs/7Yff0Q1Ld2/tables/grid-jmcNn7M8-X — zero rows reported in page metadata
+- Brand Messaging Guidelines — 0 rows reported — superhuman://docs/7Yff0Q1Ld2/tables/grid-18KEwRZXfS — zero rows reported in page metadata
+- SEO and KPI Reference — 0 rows reported — superhuman://docs/7Yff0Q1Ld2/tables/grid-ZQbebYrnw- — zero rows reported in page metadata
+- Review and Approval Queue — 0 rows reported — superhuman://docs/7Yff0Q1Ld2/tables/grid-L3uTNqiNCs — zero rows reported in page metadata
+- File Library — 1 rows reported — superhuman://docs/7Yff0Q1Ld2/tables/grid-2JFy8VMGu6 — rows read
+- Website Improvement Backlog — 3 rows reported — superhuman://docs/7Yff0Q1Ld2/tables/grid-GBUSEJhqYA — rows read
+- Bing opportunity labels — user-supplied bands — 9 rows reported — superhuman://docs/7Yff0Q1Ld2/tables/grid-EdCEy4LNqe — rows read
+- Page Summary Intake — 0 rows reported — superhuman://docs/dKELOJCSiL/tables/grid-j2OQ_Af_jp — zero rows reported in page metadata
+- Change Log — 1 rows reported — superhuman://docs/dKELOJCSiL/tables/grid-C9ZDdeq664 — rows read
+- Table 1 — 11 rows reported — superhuman://docs/6oOD9I9yvu/tables/grid-NGo4CuTcgt — rows read
+- Marketing Source and Connection Register — 15 rows reported — superhuman://docs/8i2HoOii2x/tables/grid-0kEfUCHNbb — rows read
+- Marketing Working Scorecard — 8 rows reported — superhuman://docs/8i2HoOii2x/tables/grid-nqqx4J2N2G — rows read
+- Marketing Chat and Decision Register — 10 rows reported — superhuman://docs/8i2HoOii2x/tables/grid-IcT5Gfxihp — rows read
+- Marketing SEO and Content Register — 7 rows reported — superhuman://docs/8i2HoOii2x/tables/grid-lSX0WRjYBu — rows read
+- Marketing Lead Capture Verification Map — 6 rows reported — superhuman://docs/8i2HoOii2x/tables/grid-v6C1yh3_So — rows read
+- Marketing Asset Index — 10 rows reported — superhuman://docs/8i2HoOii2x/tables/grid-unL1bfSlEI — rows read
+- KPI Register — 0 rows reported — superhuman://docs/EQefqKdAac/tables/grid-WV1eQuBcWL — zero rows reported in page metadata
+- Delivery Work Queue — 0 rows reported — superhuman://docs/EQefqKdAac/tables/grid-Wfous5phXi — zero rows reported in page metadata
+- Content Calendar — 4 rows reported — superhuman://docs/EQefqKdAac/tables/grid-Q11TBMTUFn — rows read
+- Lead Pipeline — 20 rows reported — superhuman://docs/EQefqKdAac/tables/grid-giT123us9v — rows not read
+- 6a1611fc-6596-479c-b4a0-e93ec64c256e — 221 rows reported — superhuman://docs/EQefqKdAac/tables/grid-qY4qIQFHya — rows not read
+- Items — 4 rows reported — superhuman://docs/EQefqKdAac/tables/grid-f-f6hucn-F — rows not read
+- KPI Register — 0 rows reported — superhuman://docs/il1R_iECJ2/tables/grid-WV1eQuBcWL — rows not read
+- Delivery Work Queue — 0 rows reported — superhuman://docs/il1R_iECJ2/tables/grid-Wfous5phXi — rows not read
+- Content Calendar — 4 rows reported — superhuman://docs/il1R_iECJ2/tables/grid-Q11TBMTUFn — rows not read
+- Lead Pipeline — 16 rows reported — superhuman://docs/il1R_iECJ2/tables/grid-giT123us9v — rows not read
+- 6a1611fc-6596-479c-b4a0-e93ec64c256e — 221 rows reported — superhuman://docs/il1R_iECJ2/tables/grid-qY4qIQFHya — rows not read
+- Weekly Linear Tasks — 28 rows reported — superhuman://docs/xW24tgCZSn/pages/section-r-F13KM68K/tables/table-Qi-5z7FcF1 — rows not read
+- Monthly Linear Tasks — 28 rows reported — superhuman://docs/xW24tgCZSn/pages/section-mIyfKT-sP3/tables/table-DZ3wC9D9LP — rows not read
+- Report scorecard — 12 rows reported — superhuman://docs/vzXcmKF_O8/pages/section-Cfus4MiK5g/tables/table-jlOjsIpAaz — rows not read
+- SEO clicks trend — 0 rows reported — superhuman://docs/vzXcmKF_O8/pages/section-KjcTrQvnaD/tables/table-F6vBYSj1Ne — rows not read
+- Website sessions trend — 0 rows reported — superhuman://docs/vzXcmKF_O8/pages/section-KjcTrQvnaD/tables/table-jc_BQdvaJW — rows not read
+- Weekly performance scorecard — 12 rows reported — superhuman://docs/vzXcmKF_O8/pages/section-KjcTrQvnaD/tables/table-eIu-uqjEK- — rows not read
+- Prioritized actions — 3 rows reported — superhuman://docs/vzXcmKF_O8/pages/section-KjcTrQvnaD/tables/table-qtwU6UiDWX — rows not read
+- Refresh and QA history — 1 rows reported — superhuman://docs/vzXcmKF_O8/pages/section-KjcTrQvnaD/tables/table-fCAT8EXOnt — rows not read
+- Selected pages — Clicks (28-day comparison) — 3 rows reported — superhuman://docs/vzXcmKF_O8/pages/section-KjcTrQvnaD/tables/table-f5PTrMmZBG — rows not read
+- Selected pages — Impressions (28-day comparison) — 3 rows reported — superhuman://docs/vzXcmKF_O8/pages/section-KjcTrQvnaD/tables/table-_wd-rNByB8 — rows not read
+- Selected pages — CTR (28-day comparison) — 3 rows reported — superhuman://docs/vzXcmKF_O8/pages/section-KjcTrQvnaD/tables/table-OE4Phz0-vE — rows not read
+- Weekly Metric Snapshots — 12 rows reported — superhuman://docs/vzXcmKF_O8/tables/grid-dk9Sa1hhzL — rows not read
+- Daily Trends — 0 rows reported — superhuman://docs/vzXcmKF_O8/tables/grid-FtEqA3M7-V — rows not read
+- Opportunities & Actions — 3 rows reported — superhuman://docs/vzXcmKF_O8/tables/grid-rk10u6MLad — rows not read
+- Run History — 1 rows reported — superhuman://docs/vzXcmKF_O8/tables/grid-G4fw2Px0At — rows not read
+- ClickUp record migration ledger — 0 rows reported — superhuman://docs/hzVaGteglH/tables/grid-IOr7oJ3j_c — rows not read
+- ClickUp task summaries — October 29 2026 — 693 rows reported — superhuman://docs/RHY7wTRq7m/tables/grid-DaEZEP7RAt — rows not read
+- ClickUp Pack vs Zapier — 9 rows reported — superhuman://docs/Pt4VEBiZX8/tables/grid-8u6s__Og8b — rows not read
+- Table — 3 rows reported — superhuman://docs/nWXjOdzll-/tables/grid-oP0KNMxSsB — rows not read
+- Contest Submission Tracker — Placeholder — 3 rows reported — superhuman://docs/06LoI9ywx4/tables/grid-9O42Ry7aWO — rows not read
+- Agent Submission Fields — Placeholder — 4 rows reported — superhuman://docs/06LoI9ywx4/tables/grid-saXq2qep04 — rows not read
+- Copy of Agent Submission Fields — Placeholder — 4 rows reported — superhuman://docs/06LoI9ywx4/tables/grid-MSBx2PJlVU — rows not read
+- Agent Scores — 34 rows reported — superhuman://docs/06LoI9ywx4/tables/grid-azLxOhP7aq — rows not read
+- Copy of Agent Submission Fields — Placeholder (Conflict Sat Oct 24 2026:1792884303.732) — 4 rows reported — superhuman://docs/06LoI9ywx4/tables/grid-GXNeKfNi6l — rows not read
+- Copy of Agent Submission Fields — Placeholder (Conflict Sat Oct 24 2026:1792884303.885) — 4 rows reported — superhuman://docs/06LoI9ywx4/tables/grid-bPqGWsWvFT — rows not read
+- Table 1 — 10 rows reported — superhuman://docs/06LoI9ywx4/tables/grid-flj9DUlYFv — rows not read
+- Demo Work Records — 4 rows reported — superhuman://docs/NoS6G8qbxc/tables/grid-orulwI25q1 — rows not read
+- Astro Blog Planner — 4 rows reported — superhuman://docs/N2GF3egKb5/tables/grid-xIgSLxnanN — rows not read
+- 90-Day Implementation Register — 11 rows reported — superhuman://docs/JANrQ6KpM_/tables/grid-tw04gcfERN — rows not read
+- Daily Briefing — 6 rows reported — superhuman://docs/JANrQ6KpM_/tables/grid-30mSt9bvvF — rows not read
+- parkermarketingandmanagement.com-keywords — 10 rows reported — superhuman://docs/JANrQ6KpM_/tables/grid-ySVmAPTgfI — rows not read
+- backlinks-backlinks-parkermarketingandmanagement.com — 200 rows reported — superhuman://docs/JANrQ6KpM_/tables/grid-D1WNRDGldr — rows not read
+- backlinks-backlinks-digitalvalley360.com — 50 rows reported — superhuman://docs/JANrQ6KpM_/tables/grid-a4i66XbRbf — rows not read
+- digitalvalley360.com-keywords — 40 rows reported — superhuman://docs/JANrQ6KpM_/tables/grid-i8yA-vIg_L — rows not read
+- Website Build — Master Tasks — 200 rows reported — superhuman://docs/KD3wDj68EK/tables/grid-Bh3XuJsugJ — rows not read
+- Google Ads — Master Tasks — 50 rows reported — superhuman://docs/KD3wDj68EK/tables/grid-dbuWFlPfXN — rows not read
+- Instagram & Social — Master Tasks — 50 rows reported — superhuman://docs/KD3wDj68EK/tables/grid-ImN54U2NBS — rows not read
+- Client Setup — Fill Before Activation — 25 rows reported — superhuman://docs/KD3wDj68EK/tables/grid-wFvotnaLGr — rows not read
+- Report month — 1 rows reported — superhuman://docs/lwjcWEk3K4/pages/section-wbPZjjC5rc/tables/table-kWCajxajcW — rows not read
+- Channel health — 5 rows reported — superhuman://docs/lwjcWEk3K4/pages/section-wbPZjjC5rc/tables/table-TGQeBOx_dh — rows not read
+- Scorecard — 25 rows reported — superhuman://docs/lwjcWEk3K4/pages/section-wbPZjjC5rc/tables/table-MCcDjNbzHh — rows not read
+- Organic search clicks vs. 50/month target — 12 rows reported — superhuman://docs/lwjcWEk3K4/pages/section-wbPZjjC5rc/tables/table-Fe5YBf1gxS — rows not read
+- Verified leads by channel — 12 rows reported — superhuman://docs/lwjcWEk3K4/pages/section-wbPZjjC5rc/tables/table-G9gO8ZEc-i — rows not read
+- Rollout progress — 4 rows reported — superhuman://docs/lwjcWEk3K4/pages/section-wbPZjjC5rc/tables/table-Hpf_AzhzP4 — rows not read
+- Due in the next 7 days — 14 rows reported — superhuman://docs/lwjcWEk3K4/pages/section-wbPZjjC5rc/tables/table-S-6vJ6eDfK — rows not read
+- Needs attention — 22 rows reported — superhuman://docs/lwjcWEk3K4/pages/section-wbPZjjC5rc/tables/table-cuk3XHV3GG — rows not read
+- Tasks — 38 rows reported — superhuman://docs/lwjcWEk3K4/tables/grid-ltDpWfxMsj — rows not read
+- Weeks — 27 rows reported — superhuman://docs/lwjcWEk3K4/tables/grid-ND-bkISiSZ — rows not read
+- Google clicks: 7 in Sep 2026 vs. a 50/month target (peak 20 in Nov 2025) 2 — 12 rows reported — superhuman://docs/lwjcWEk3K4/pages/section-EHI6TaFvjF/tables/table-MegL34-dIq — rows not read
+- Impressions peaked at 2,633 in Mar 2026 and fell 91% to 247 by Sep 2 — 12 rows reported — superhuman://docs/lwjcWEk3K4/pages/section-EHI6TaFvjF/tables/table-daFSicm7HY — rows not read
+- Google CTR recovered to 2.8% in Sep, above the 2.5% target 2 — 12 rows reported — superhuman://docs/lwjcWEk3K4/pages/section-EHI6TaFvjF/tables/table-gfrgKfM9Wz — rows not read
+- Average position improved to 11.4 in Sep from 20.8 in Aug (target 10; lower is better) 2 — 12 rows reported — superhuman://docs/lwjcWEk3K4/pages/section-EHI6TaFvjF/tables/table-9pE4OIdJHv — rows not read
+- Google drives 93 of 104 search clicks in the last 12 months; Bing adds 2 — 12 rows reported — superhuman://docs/lwjcWEk3K4/pages/section-EHI6TaFvjF/tables/table-c0e-ejr3TE — rows not read
+- Daily Google impressions, 7-day total (last 6 months) 2 — 180 rows reported — superhuman://docs/lwjcWEk3K4/pages/section-EHI6TaFvjF/tables/table-MqzTUiSvU2 — rows not read
+- The home page drew 136 sessions; no other page passed 2 — 12 rows reported — superhuman://docs/lwjcWEk3K4/pages/section-2KclHhsdy8/tables/table-GOaSzdHDcy — rows not read
+- Bots (544 sessions) outnumbered real visitors (414) 2 — 2 rows reported — superhuman://docs/lwjcWEk3K4/pages/section-2KclHhsdy8/tables/table-YKLSnkVI0b — rows not read
+- Bot sessions by detection type (one session can be flagged more than once) 2 — 5 rows reported — superhuman://docs/lwjcWEk3K4/pages/section-2KclHhsdy8/tables/table-l_96qN-sWv — rows not read
+- 7 'Contact us' clicks turned into only 2 form submissions 2 — 3 rows reported — superhuman://docs/lwjcWEk3K4/pages/section-2KclHhsdy8/tables/table-cBtYoN_X_t — rows not read
+- Google sent 12 sessions and Bing 6; 21 came from internal links 2 — 12 rows reported — superhuman://docs/lwjcWEk3K4/pages/section-2KclHhsdy8/tables/table-nTIy90PkKu — rows not read
+- Friction signals: 9 quick-back and 6 dead-click sessions, no rage clicks 2 — 4 rows reported — superhuman://docs/lwjcWEk3K4/pages/section-2KclHhsdy8/tables/table-VrJJhKPUWm — rows not read
+- Core Web Vitals: LCP 2.6 s and INP 274 ms need improvement 2 — 4 rows reported — superhuman://docs/lwjcWEk3K4/pages/section-2KclHhsdy8/tables/table-kDEgA5_nEi — rows not read
+- 19 linking pages: 13 seen in 2026, mostly directory and data-profile sites 2 — 19 rows reported — superhuman://docs/lwjcWEk3K4/pages/section-LQw_78bxYm/tables/table-ocnq4LVzDI — rows not read
+- Linking pages 2 — 19 rows reported — superhuman://docs/lwjcWEk3K4/pages/section-LQw_78bxYm/tables/table-yi2MqzGXGY — rows not read
+- 134 of 154 KPIs are not started; 14 are tracked manually (all SEO) 2 — 154 rows reported — superhuman://docs/lwjcWEk3K4/pages/section-1X6QnkB2SW/tables/table--mP3MYF2S3 — rows not read
+- Share of each channel's KPIs that are being tracked 2 — 5 rows reported — superhuman://docs/lwjcWEk3K4/pages/section-1X6QnkB2SW/tables/table-NnoTOkkueg — rows not read
+- Scorecard status by channel for the report month 2 — 5 rows reported — superhuman://docs/lwjcWEk3K4/pages/section-1X6QnkB2SW/tables/table-IfaIVANEtt — rows not read
+- Burndown: 120.5 planned hours from Oct 8, 2026 to Mar 31, 2027 2 — 27 rows reported — superhuman://docs/lwjcWEk3K4/pages/section-rOtWS-rzcn/tables/table-wju6ZzxxNp — rows not read
+- Workload: 16 tasks (27 hours) are due the week of Oct 2 — 16 rows reported — superhuman://docs/lwjcWEk3K4/pages/section-rOtWS-rzcn/tables/table-uUB3ailoQH — rows not read
+- Open hours by owner: Dev carries 49 and Founder 2 — 38 rows reported — superhuman://docs/lwjcWEk3K4/pages/section-rOtWS-rzcn/tables/table-SMFE5fQ83o — rows not read
+- Rollout progress by phase (effort-weighted) 2 — 4 rows reported — superhuman://docs/lwjcWEk3K4/pages/section-rOtWS-rzcn/tables/table-49dLzYO6MG — rows not read
+- KPIs — 154 rows reported — superhuman://docs/lwjcWEk3K4/tables/grid-MpfWTNuVJ- — rows not read
+- Monthly Data — 65 rows reported — superhuman://docs/lwjcWEk3K4/tables/grid-RIHtbrEl5Y — rows not read
+- Monthly Scorecard — 27 rows reported — superhuman://docs/lwjcWEk3K4/tables/grid-dce0gmoBjJ — rows not read
+- Upload Log — 4 rows reported — superhuman://docs/lwjcWEk3K4/tables/grid-S-ziTQNjIc — rows not read
+- Upload Rollup — 33 rows reported — superhuman://docs/lwjcWEk3K4/tables/grid-BVl9-EC4dc — rows not read
+- Add a monthly number (client form) — 0 rows reported — superhuman://docs/lwjcWEk3K4/pages/section-8Z22TaPMbo/tables/table-Iu59oxDD_b — rows not read
+- Valid keys — 103 rows reported — superhuman://docs/lwjcWEk3K4/pages/section-8Z22TaPMbo/tables/table-rhGeioPZkt — rows not read
+- Key errors (should be empty) — 0 rows reported — superhuman://docs/lwjcWEk3K4/pages/section-8Z22TaPMbo/tables/table-AfXc4SOPEw — rows not read
+- Raw GSC Daily — 488 rows reported — superhuman://docs/lwjcWEk3K4/tables/grid-ZE0ChhaYnF — rows not read
+- Raw Bing Daily — 513 rows reported — superhuman://docs/lwjcWEk3K4/tables/grid-cRHLvOMg8P — rows not read
+- Raw Clarity Summary — 83 rows reported — superhuman://docs/lwjcWEk3K4/tables/grid-F6VZxmwbbN — rows not read
+- Raw Backlinks — 19 rows reported — superhuman://docs/lwjcWEk3K4/tables/grid-ZqkAWlUQju — rows not read
+- Settings — 1 rows reported — superhuman://docs/lwjcWEk3K4/tables/grid-O5tuUFGoYm — rows not read
+- Channels — 5 rows reported — superhuman://docs/lwjcWEk3K4/tables/grid-Px3bDpuSuo — rows not read
+- Phases — 4 rows reported — superhuman://docs/lwjcWEk3K4/tables/grid-lsAVwHsQqI — rows not read
+- Owners — 8 rows reported — superhuman://docs/lwjcWEk3K4/tables/grid-vyB_kndj9R — rows not read
+- Lifecycle Gates — 12 rows reported — superhuman://docs/ySNAh9cuzI/tables/grid-b1zczGse0y — rows not read
+- Reusable Task Register — 10 rows reported — superhuman://docs/ySNAh9cuzI/tables/grid-R0zZVUap6q — rows not read
+- Change and Decision Register — 0 rows reported — superhuman://docs/ySNAh9cuzI/tables/grid-wQC_eQCusq — rows not read
+- Funding and Exposure Register — 0 rows reported — superhuman://docs/ySNAh9cuzI/tables/grid-oZBdWiEtQi — rows not read
+- Evidence Acceptance and Handover Checklist — 10 rows reported — superhuman://docs/ySNAh9cuzI/tables/grid-1SbUB5M696 — rows not read
+- Disabled Automation Build Register — 10 rows reported — superhuman://docs/ySNAh9cuzI/tables/grid-HRfMXDv7wR — rows not read
+- Table 1 — 7 rows reported — superhuman://docs/92il9gQ6ic/tables/grid-srpYSBhnbq — rows not read
+- Table 2 — 7 rows reported — superhuman://docs/92il9gQ6ic/tables/grid-4B8O9P2bcR — rows not read
+- Table 3 — 6 rows reported — superhuman://docs/92il9gQ6ic/tables/grid-QYzT466MBy — rows not read
+- Report month — 1 rows reported — superhuman://docs/7zhYI6J4Ie/pages/section-wbPZjjC5rc/tables/table-kWCajxajcW — rows not read
+- Channel health — 5 rows reported — superhuman://docs/7zhYI6J4Ie/pages/section-wbPZjjC5rc/tables/table-TGQeBOx_dh — rows not read
+- Scorecard — 25 rows reported — superhuman://docs/7zhYI6J4Ie/pages/section-wbPZjjC5rc/tables/table-MCcDjNbzHh — rows not read
+- Organic search clicks by month — 12 rows reported — superhuman://docs/7zhYI6J4Ie/pages/section-wbPZjjC5rc/tables/table-Fe5YBf1gxS — rows not read
+- Verified leads by channel — 12 rows reported — superhuman://docs/7zhYI6J4Ie/pages/section-wbPZjjC5rc/tables/table-G9gO8ZEc-i — rows not read
+- Rollout progress — 4 rows reported — superhuman://docs/7zhYI6J4Ie/pages/section-wbPZjjC5rc/tables/table-Hpf_AzhzP4 — rows not read
+- Due in the next 7 days — 14 rows reported — superhuman://docs/7zhYI6J4Ie/pages/section-wbPZjjC5rc/tables/table-S-6vJ6eDfK — rows not read
+- Needs attention — 22 rows reported — superhuman://docs/7zhYI6J4Ie/pages/section-wbPZjjC5rc/tables/table-cuk3XHV3GG — rows not read
+- Tasks — 38 rows reported — superhuman://docs/7zhYI6J4Ie/tables/grid-ltDpWfxMsj — rows not read
+- KPIs — 154 rows reported — superhuman://docs/7zhYI6J4Ie/tables/grid-MpfWTNuVJ- — rows not read
+- Monthly Data — 65 rows reported — superhuman://docs/7zhYI6J4Ie/tables/grid-RIHtbrEl5Y — rows not read
+- Monthly Scorecard — 27 rows reported — superhuman://docs/7zhYI6J4Ie/tables/grid-dce0gmoBjJ — rows not read
+- Settings — 1 rows reported — superhuman://docs/7zhYI6J4Ie/tables/grid-O5tuUFGoYm — rows not read
+- Channels — 5 rows reported — superhuman://docs/7zhYI6J4Ie/tables/grid-Px3bDpuSuo — rows not read
+- Phases — 4 rows reported — superhuman://docs/7zhYI6J4Ie/tables/grid-lsAVwHsQqI — rows not read
+- Owners — 8 rows reported — superhuman://docs/7zhYI6J4Ie/tables/grid-vyB_kndj9R — rows not read
+- Andrew's Principles — 12 rows reported — superhuman://docs/eDgTb1ZEut/tables/grid--Jf6J3chqa — rows not read
+- Q&A Log — 3 rows reported — superhuman://docs/eDgTb1ZEut/tables/grid-m3sO90KTH1 — rows not read
+- Table 1 — 8 rows reported — superhuman://docs/eDgTb1ZEut/tables/grid-ot5HRLoxX6 — rows not read
+- Project Task Template — 41 rows reported — superhuman://docs/eDgTb1ZEut/tables/grid-dAoB-SQT7O — rows not read
+- Blocked Tasks — 0 rows reported — superhuman://docs/eDgTb1ZEut/tables/grid-E_UN9zU8fA — rows not read
+- Due This Week 2 — 0 rows reported — superhuman://docs/eDgTb1ZEut/tables/grid-87GeIlfGR5 — rows not read
+- Completed This Week 2 — 0 rows reported — superhuman://docs/eDgTb1ZEut/tables/grid-FOUxKG0A5x — rows not read
+- Upcoming Milestones — 7 rows reported — superhuman://docs/eDgTb1ZEut/tables/grid-SehmjHF62I — rows not read
+- All Tasks — 98 rows reported — superhuman://docs/eDgTb1ZEut/tables/grid-b0Av4p0peu — rows not read
+- Table 2 — 4 rows reported — superhuman://docs/eDgTb1ZEut/tables/grid-zUMDX5OX1t — rows not read
+- Table 7 — 9 rows reported — superhuman://docs/NCT0DgkYH0/tables/grid-X-VTTh4Dgy — rows not read
+- Table 1 — 6 rows reported — superhuman://docs/NCT0DgkYH0/tables/grid-1SwtYKjdfr — rows not read
+- Table 2 — 8 rows reported — superhuman://docs/NCT0DgkYH0/tables/grid-6l8ZU5F4Q0 — rows not read
+- Table 3 — 8 rows reported — superhuman://docs/NCT0DgkYH0/tables/grid-q2q1TfJ8lb — rows not read
+- Table 4 — 8 rows reported — superhuman://docs/NCT0DgkYH0/tables/grid-XNOUS93V9a — rows not read
+- Table 5 — 9 rows reported — superhuman://docs/NCT0DgkYH0/tables/grid-pXXrVB-0Nd — rows not read
+- Table 6 — 5 rows reported — superhuman://docs/NCT0DgkYH0/tables/grid-FP97APQO1N — rows not read
+- Risk Register — 9 rows reported — superhuman://docs/NCT0DgkYH0/tables/grid-VBceSf81oA — rows not read
+- Tasks — 10 rows reported — superhuman://docs/gPVx3zWzCF/tables/grid-S74hrLQBTf — rows not read
+- Chart 2 — 88 rows reported — superhuman://docs/gPVx3zWzCF/tables/grid-ku31GYoWqu — rows not read
+- Critical issues — 8 rows reported — superhuman://docs/gPVx3zWzCF/tables/grid-vbbD6tmtUW — rows not read
+- Metadata — 1 rows reported — superhuman://docs/gPVx3zWzCF/tables/grid-xgT4UT-Z-D — rows not read
+- Non-critical issues — 0 rows reported — superhuman://docs/gPVx3zWzCF/tables/grid-SMDKPCINgh — rows not read
+- Landing page report — 27 rows reported — superhuman://docs/gPVx3zWzCF/tables/grid-5ZrXgJ__U_ — rows not read
+- Chart 3 — 488 rows reported — superhuman://docs/gPVx3zWzCF/tables/grid-E96OQsqzKa — rows not read
+- Queries — 1000 rows reported — superhuman://docs/gPVx3zWzCF/tables/grid-J1Zk5lXGmj — rows not read
+- Countries — 163 rows reported — superhuman://docs/gPVx3zWzCF/tables/grid-WFjXMv0kKz — rows not read
+- Devices — 3 rows reported — superhuman://docs/gPVx3zWzCF/tables/grid-lh10i8fJMi — rows not read
+- Search appearance — 1 rows reported — superhuman://docs/gPVx3zWzCF/tables/grid-WpNM6N2SFE — rows not read
+- Filters — 2 rows reported — superhuman://docs/gPVx3zWzCF/tables/grid-nw-7FZLGBd — rows not read
+- Projects at Risk — 0 rows reported — superhuman://docs/zO_aQT6rAt/pages/section-Skeb37VS_c/tables/table-9peBv979_Y — rows not read
+- Project Health Distribution — 0 rows reported — superhuman://docs/zO_aQT6rAt/pages/section-Skeb37VS_c/tables/table-1bRM7EGGT2 — rows not read
+- Overdue Tasks — 0 rows reported — superhuman://docs/zO_aQT6rAt/pages/section-Skeb37VS_c/tables/table-FeOGrJNfON — rows not read
+- Blocked Work — 0 rows reported — superhuman://docs/zO_aQT6rAt/pages/section-Skeb37VS_c/tables/table-4u9SIwK3l9 — rows not read
+- Task Status Distribution — 99 rows reported — superhuman://docs/zO_aQT6rAt/pages/section-Skeb37VS_c/tables/table-6AXIf_FQnF — rows not read
+- Workload by Owner — 1 rows reported — superhuman://docs/zO_aQT6rAt/pages/section-Skeb37VS_c/tables/table-FdMz12KZ6Q — rows not read
+- Clients — 1 rows reported — superhuman://docs/zO_aQT6rAt/tables/grid-0-S0_MesqC — rows not read
+- Client Contacts — 0 rows reported — superhuman://docs/zO_aQT6rAt/tables/grid-urfkzlAg5M — rows not read
+- Master Tasks — 103 rows reported — superhuman://docs/zO_aQT6rAt/tables/grid-RMrhiD8A9t — rows not read
+- Meetings — 0 rows reported — superhuman://docs/zO_aQT6rAt/tables/grid-Scjt8qnwgG — rows not read
+- Status Reports — 0 rows reported — superhuman://docs/zO_aQT6rAt/tables/grid-ECb99Ha3E0 — rows not read
+- Configuration — 5 rows reported — superhuman://docs/zO_aQT6rAt/tables/grid-cmbBoNNGr9 — rows not read
+- Work Queue — 7 rows reported — superhuman://docs/zO_aQT6rAt/tables/grid-HpcvkURwkt — rows not read
+- Approval Queue — 0 rows reported — superhuman://docs/zO_aQT6rAt/tables/grid-1zvbFdRd76 — rows not read
+- System Findings — 2 rows reported — superhuman://docs/zO_aQT6rAt/tables/grid-Q39Cv4XWVG — rows not read
+- Change Log — 11 rows reported — superhuman://docs/zO_aQT6rAt/tables/grid-5Geodrwt-n — rows not read
+- Services — 12 rows reported — superhuman://docs/zO_aQT6rAt/tables/grid-ylNHE189zp — rows not read
+- Project Types — 6 rows reported — superhuman://docs/zO_aQT6rAt/tables/grid-z_mhcbiIkj — rows not read
+- People and Capacity — 1 rows reported — superhuman://docs/zO_aQT6rAt/tables/grid-Kanl_5K3ic — rows not read
+- Workflow Templates — 6 rows reported — superhuman://docs/zO_aQT6rAt/tables/grid-vSht3ja9J5 — rows not read
+- Template Tasks — 60 rows reported — superhuman://docs/zO_aQT6rAt/tables/grid-OvG2m6j8Xq — rows not read
+- Archived Validation Results — 9 rows reported — superhuman://docs/zO_aQT6rAt/pages/section-9Cmj2X44p7/tables/table-LYwfyBceAx — rows not read
+- Completed Specialist Work — 7 rows reported — superhuman://docs/zO_aQT6rAt/pages/section-9Cmj2X44p7/tables/table-4RrPDK4kF7 — rows not read
+- Implementation Findings — 2 rows reported — superhuman://docs/zO_aQT6rAt/pages/section-9Cmj2X44p7/tables/table-5rb0RHW07R — rows not read
+- Implementation Change Log — 11 rows reported — superhuman://docs/zO_aQT6rAt/pages/section-9Cmj2X44p7/tables/table-tPVEvK48LP — rows not read
+- All Product Launches — 11 rows reported — superhuman://docs/esLHv_ZUDW/tables/grid-gifjvFPzbV — rows not read
+- All Launch Steps — 74 rows reported — superhuman://docs/esLHv_ZUDW/tables/grid-I3sPB0N2qE — rows not read
+- View of All Product Launches — 11 rows reported — superhuman://docs/esLHv_ZUDW/pages/section-AiyxBhh5da/tables/table--5RTKXcSCb — rows not read
+- All Launch Steps 2 — 74 rows reported — superhuman://docs/esLHv_ZUDW/tables/grid-f5JH60Ae_K — rows not read
+- Design Review Board — 74 rows reported — superhuman://docs/esLHv_ZUDW/pages/section-04qzbF_fHk/tables/table-Ejzf3kahln — rows not read
+- Code Review Queue — 74 rows reported — superhuman://docs/esLHv_ZUDW/pages/section-U1ktHB76hi/tables/table-AAPP1nN1q3 — rows not read
+- Localization Queue — 74 rows reported — superhuman://docs/esLHv_ZUDW/pages/section-rmpBfX_IQD/tables/table-B1uVP9EuI2 — rows not read
+- Active Privacy Reviews — 74 rows reported — superhuman://docs/esLHv_ZUDW/pages/section-4afzjvlMhH/tables/table--Fy6rnOvXg — rows not read
+- Previous Privacy Reviews — 74 rows reported — superhuman://docs/esLHv_ZUDW/pages/section-4afzjvlMhH/tables/table-UoY7Dm0kDY — rows not read
+- Table 1 — 6 rows reported — superhuman://docs/IdURQhoQa6/tables/grid-Mt1sg3i2sq — rows not read
+- Table 2 — 5 rows reported — superhuman://docs/IdURQhoQa6/tables/grid-k3kq9mnMCW — rows not read
+- Table 3 — 5 rows reported — superhuman://docs/IdURQhoQa6/tables/grid-Oa09RfJHVk — rows not read
+- Table 4 — 4 rows reported — superhuman://docs/IdURQhoQa6/tables/grid-Jo3hwtfGen — rows not read
+- Table 5 — 5 rows reported — superhuman://docs/IdURQhoQa6/tables/grid-kcuEEgmc79 — rows not read
+- Table 6 — 6 rows reported — superhuman://docs/IdURQhoQa6/tables/grid-sfIBWyvJMv — rows not read
+- Tasks — 21 rows reported — superhuman://docs/IdURQhoQa6/tables/grid-cCNpSZz_wq — rows not read
+- Quarter 1 Growth Chart — 90 rows reported — superhuman://docs/NJQsUZuE5R/pages/section-wC6724oWO_/tables/table-uRgJ4vD0Q5 — rows not read
+- Quarter 2 Growth Chart — 91 rows reported — superhuman://docs/NJQsUZuE5R/pages/section-wC6724oWO_/tables/table-eqrrBGtS8O — rows not read
+- Quarter 3 Growth Chart — 91 rows reported — superhuman://docs/NJQsUZuE5R/pages/section-wC6724oWO_/tables/table-sdDrzFwxHG — rows not read
+- Quarter 4 Growth Chart — 87 rows reported — superhuman://docs/NJQsUZuE5R/pages/section-wC6724oWO_/tables/table-TJB6hTEpxw — rows not read
+- Traffic Sources — 221 rows reported — superhuman://docs/NJQsUZuE5R/pages/section-wC6724oWO_/tables/table-Yy3sdfFdtP — rows not read
+- Annual Growth — 359 rows reported — superhuman://docs/NJQsUZuE5R/pages/section-wC6724oWO_/tables/table-RlvQ37UrRo — rows not read
+- 90 Days Views by Traffic Source — 0 rows reported — superhuman://docs/NJQsUZuE5R/pages/section-wC6724oWO_/tables/table-LPb_PCrKZc — rows not read
+- Q1 Data Sheet — 90 rows reported — superhuman://docs/NJQsUZuE5R/pages/section-6vqU2AZoU7/tables/table-SvDE8_KAuw — rows not read
+- Q2 Data Sheet — 91 rows reported — superhuman://docs/NJQsUZuE5R/pages/section-iIU5H_wqN3/tables/table-awHi3ARFbU — rows not read
+- Q3 Data Sheet — 91 rows reported — superhuman://docs/NJQsUZuE5R/pages/section-EloTXFifNb/tables/table-76psjB9tsR — rows not read
+- Q4 Data Sheet — 87 rows reported — superhuman://docs/NJQsUZuE5R/pages/section-2AafkV_Wql/tables/table-C4RNJo26T6 — rows not read
+- Viewer demographics — 0 rows reported — superhuman://docs/NJQsUZuE5R/tables/grid-sync-10003-ageRange — rows not read
+- Data Sheet — 877 rows reported — superhuman://docs/NJQsUZuE5R/tables/grid-WTGYo371Ie — rows not read
+- videoTable — 29 rows reported — superhuman://docs/NJQsUZuE5R/tables/grid-sync-10003-Video — rows not read
+- videoTrafficSources — 1000 rows reported — superhuman://docs/NJQsUZuE5R/tables/grid-sync-10003-trafficSource — rows not read
+- sourceKey — 9 rows reported — superhuman://docs/NJQsUZuE5R/tables/grid-ggfDGsQ-qw — rows not read
+- channelStatistics — 876 rows reported — superhuman://docs/NJQsUZuE5R/tables/grid-sync-10003-channelDate — rows not read
+- Tasks — 3 rows reported — superhuman://docs/c13WXF9Dee/tables/grid-e0jmI8Zuut — rows not read
+- Launch checklist — 8 rows reported — superhuman://docs/c13WXF9Dee/tables/grid-_9bhPhYYsc — rows not read
+- 🎯 Key objectives — 3 rows reported — superhuman://docs/c13WXF9Dee/tables/grid-CJDfg7XJw- — rows not read
+- Success plan — 6 rows reported — superhuman://docs/c13WXF9Dee/tables/grid-7oqEqNvPHy — rows not read
+- Milestones by objective — 6 rows reported — superhuman://docs/c13WXF9Dee/pages/section-4aaRlcog08/tables/table-XdgiauLkKO — rows not read
+- Companies — 5 rows reported — superhuman://docs/c13WXF9Dee/tables/grid-ncLeoGO7pq — rows not read
+- Contacts — 6 rows reported — superhuman://docs/c13WXF9Dee/tables/grid-cL9Kfmu789 — rows not read
+- Meeting notes — 3 rows reported — superhuman://docs/c13WXF9Dee/tables/grid-EwkLyD8clS — rows not read
+- Task tracker — 4 rows reported — superhuman://docs/c13WXF9Dee/tables/grid-nLKSXR9p7j — rows not read
+- Pre-meeting prep — 8 rows reported — superhuman://docs/c13WXF9Dee/tables/grid-GNPGQyNuDK — rows not read
+- Task tracker 2 — 4 rows reported — superhuman://docs/c13WXF9Dee/tables/grid-Hu1L0BZU0- — rows not read
+- Tasks — 1 rows reported — superhuman://docs/dBrPAZTu8o/tables/grid-dGqFS_r4Mi — rows not read
+- Feature Progress — 17 rows reported — superhuman://docs/vxIpUh7Xex/pages/section-knobxJD8Ub/tables/table-yhZZN1czh1 — rows not read
+- Teams — 4 rows reported — superhuman://docs/vxIpUh7Xex/tables/grid-JJTHUcihAb — rows not read
+- Milestones — 4 rows reported — superhuman://docs/vxIpUh7Xex/tables/grid-cj9lCr4aie — rows not read
+- Features — 49 rows reported — superhuman://docs/vxIpUh7Xex/tables/grid-G1hxcfszsl — rows not read
+- Features w/ Funding Shortage — 4 rows reported — superhuman://docs/vxIpUh7Xex/pages/section-Sopm9tDYGp/tables/table-JfcFGAoj_P — rows not read
+- Table 1 — 7 rows reported — superhuman://docs/gPVx3zWzCF/tables/grid-mLipPwxm4P — rows not read
+- Chart — 49 rows reported — superhuman://docs/gPVx3zWzCF/tables/grid-fx8n0o2G7q — rows not read
+- Table 2 — 24 rows reported — superhuman://docs/gPVx3zWzCF/tables/grid-icPOYT5jit — rows not read
+- Table 3 — 24 rows reported — superhuman://docs/gPVx3zWzCF/tables/grid-S6oLFbxjCT — rows not read
+- Pages — 43 rows reported — superhuman://docs/gPVx3zWzCF/tables/grid-ap02Z88qxt — rows not read
+- Projects — 1 rows reported — superhuman://docs/zO_aQT6rAt/tables/grid-A1sxfviiWT — rows not read
+- Milestones — 1 rows reported — superhuman://docs/zO_aQT6rAt/tables/grid-gSt5Z6ma0l — rows not read
+- Sample Test Notes — 9 rows reported — superhuman://docs/zO_aQT6rAt/tables/grid-SvGHeaP23B — rows not read
+- Audit Findings — 0 rows reported — superhuman://docs/zO_aQT6rAt/tables/grid-Rfq6ALQPVa — rows not read
+- Audit Findings by Severity — 0 rows reported — superhuman://docs/zO_aQT6rAt/pages/section-7bemAXB1_1/tables/table-H5oj5D09k9 — rows not read
+- website tasks — 98 rows reported — superhuman://docs/zO_aQT6rAt/tables/grid-cW0yJw2zgL — rows not read
+- Risks and Issues — 1 rows reported — superhuman://docs/zO_aQT6rAt/tables/grid-6J95ySwhFe — rows not read
+- Features — 49 rows reported — superhuman://docs/esLHv_ZUDW/tables/grid-RlDnZWqP_I — rows not read
+- Features 3 — 49 rows reported — superhuman://docs/esLHv_ZUDW/tables/grid-hsCc0R7lIr — rows not read
+- Teams — 4 rows reported — superhuman://docs/esLHv_ZUDW/tables/grid-1CSkr5t_17 — rows not read
+- Milestones — 4 rows reported — superhuman://docs/esLHv_ZUDW/tables/grid-iGdJNWtZeQ — rows not read
+- Features 2 — 49 rows reported — superhuman://docs/esLHv_ZUDW/tables/grid-U4tZxK76M1 — rows not read
+- Features w/ Funding Shortage — 4 rows reported — superhuman://docs/esLHv_ZUDW/pages/section-LlhbrOlan8/tables/table-iaUUIpijP2 — rows not read
+- Features 4 — 49 rows reported — superhuman://docs/esLHv_ZUDW/tables/grid-gdtwN22mxf — rows not read
+- Features 5 — 49 rows reported — superhuman://docs/esLHv_ZUDW/tables/grid-LLOAbCsAdC — rows not read
+- Features 6 — 49 rows reported — superhuman://docs/esLHv_ZUDW/tables/grid-BBJx6sxdyo — rows not read
+- Functional Team — 7 rows reported — superhuman://docs/esLHv_ZUDW/tables/grid-zjOXom0eVe — rows not read
+- Organizational Team — 4 rows reported — superhuman://docs/esLHv_ZUDW/tables/grid-pY7W4or7Jl — rows not read
+- Launch Steps Template — 10 rows reported — superhuman://docs/esLHv_ZUDW/tables/grid-W9JtF0vd1m — rows not read
+- Recently-added launches 2 — 4 rows reported — superhuman://docs/esLHv_ZUDW/pages/section-wkFKtYTayR/tables/table-9ZLx5DK2j7 — rows not read
+

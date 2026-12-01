@@ -7,6 +7,7 @@ dist/
 build/
 coverage/
 .cache/
+.coda.json
 *.tsbuildinfo
 /.codex/config.toml
 /.vscode/mcp.json

@@ -1,5 +1,11 @@
 # Phase 3: Read-Only Integration Pilot
 
+## Check on November 20, 2026
+
+Run ID: `P3-DOCS-20261120-1346`. At approximately 1:46 PM America/Phoenix, Codex read the synthetic fixture page, table schema, and all four rows through the Superhuman Docs connected app. Rows A–C have Record Type Active, Status Open, owner, next action and due date; their source dates are October 26. Row D is a Template. The six columns required by the local adapter are present. Against the fixture's October 27 reference time, A–C meet its three named required-field rules and are not stale; D is excluded. Acceptance Evidence is blank on all four rows, and the fixture does not require it for open work. The connected app exposed writable column metadata; view-only permissions were not established. No external write was requested or performed by this check; external state was not independently audited for unrelated changes.
+
+The local automated test suite passed 6 of 6 tests on November 20. These use synthetic or mocked inputs and do not establish a live REST integration. The project-specific Docs token and source ID variables were absent from the process, user, and machine environments inspected; a separate server process may have its own environment. No authenticated local adapter request was made. The browser access host was unavailable, so the existing Go agent's current settings and permissions could not be inspected and no Go scenario was run. Next: make the existing project-scoped read-only token available to a controlled test process and restore browser access, then follow the procedure below. The connected-app fixture read does not convert the reserved Go test cases into passes.
+
 **Status: BLOCKED — fixture baseline independently reported; live Go execution and pilot scenarios not verified.**
 
 ## Fixture baseline
